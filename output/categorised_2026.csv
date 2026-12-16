@@ -1,0 +1,1042 @@
+date,narration,debit,credit,category,confidence,needs_review
+2026-01-01,UPI/DR/357804031504/Santosh Tea/HDFC/9819011223@ybl/Payment,26,0,Food out,0.97,False
+2026-01-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-500737018221,0,8000,Income,0.74,False
+2026-01-02,UPI/DR/321515972424/SWIGGY/SBIN/swiggy@icici/Payment,606,0,Food delivery,0.91,False
+2026-01-02,UPI/DR/149195847376/Santosh Tea/HDFC/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-01-02,UPI/DR/802502780636/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,24,0,Transport,0.96,False
+2026-01-02,UPI/DR/692093570168/SURESH YADAV/UTIB/7738099876@paytm/Payment,104,0,Transport,0.92,False
+2026-01-03,UPI/DR/644988822618/Apollo Pharmacies Ltd/HDFC/apollo@axisbank/Payment,572,0,Health,0.36,False
+2026-01-03,UPI/DR/820749654126/KARAN KAPOOR/ICIC/7990345307@ybl/Payment,977,0,Transfers to friends,0.24,True
+2026-01-05,UPI/DR/367751058284/SOMAIYA CANTEEN/PYTM/somaiyacanteen@sbi/Payment,120,0,Food out,0.95,False
+2026-01-05,UPI/DR/832916799353/UBER INDIA/UTIB/uber@axisbank/Payment,269,0,Transport,0.86,False
+2026-01-05,UPI/DR/352920236733/SURESH YADAV/SBIN/7738099876@paytm/Payment,110,0,Transport,0.92,False
+2026-01-05,UPI/DR/521220173211/BLINKIT/HDFC/blinkit@hdfcbank/Payment,370,0,Food delivery,0.36,True
+2026-01-05,UPI/DR/336062389139/Mahesh Vada Pav/YESB/9867012345@ybl/Payment,40,0,Food out,0.56,True
+2026-01-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-910567906065,6500,0,Rent,0.67,False
+2026-01-06,UPI/DR/393369004683/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-01-06,UPI/DR/259172457538/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,51,0,Food out,0.95,False
+2026-01-06,UPI/DR/411879883418/Mahesh Vada Pav/PYTM/9867012345@ybl/Payment,26,0,Food out,0.56,True
+2026-01-07,UPI/DR/235182358992/Santosh Tea/UTIB/9819011223@ybl/Payment,25,0,Food out,0.97,False
+2026-01-07,UPI/DR/276968416497/Santosh Tea/PYTM/9819011223@ybl/Payment,25,0,Food out,0.97,False
+2026-01-08,UPI/DR/518041305990/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,53,0,Transport,0.96,False
+2026-01-08,UPI/DR/216354378240/BLINKIT/YESB/blinkit@hdfcbank/Payment,142,0,Transport,0.49,True
+2026-01-08,UPI/DR/287059072007/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,60,0,Food out,0.39,True
+2026-01-09,UPI/DR/714232452550/RELIANCE JIO/YESB/jio@sbi/Payment,299,0,Bills & recharge,0.58,False
+2026-01-09,UPI/DR/940186271748/ROPPEN TRANSPORTATION/UTIB/rapido@axisbank/Payment,76,0,Transport,0.49,True
+2026-01-09,UPI/DR/317995432161/Amazon Pay India/SBIN/amazonpay@apl/Electricity bill,1067,0,Bills & recharge,0.53,True
+2026-01-10,UPI/DR/936047064818/Zomato Ltd/ICIC/zomato@hdfcbank/Payment,233,0,Food delivery,0.91,False
+2026-01-10,UPI/DR/141248302303/Santosh Tea/ICIC/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-01-10,UPI/DR/661415925219/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,70,0,Food out,0.95,False
+2026-01-10,UPI/DR/580373698347/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,34,0,Transport,0.96,False
+2026-01-10,UPI/DR/394925359455/KIRANAKART TECHNOLOGIES/SBIN/zepto@ybl/Payment,218,0,Groceries,0.85,False
+2026-01-10,UPI/DR/506383323993/BLINK COMMERCE/ICIC/blinkit@hdfcbank/Payment,687,0,Food delivery,0.36,True
+2026-01-11,UPI/DR/596766852748/DMART/YESB/dmart@hdfcbank/Payment,751,0,Groceries,0.8,False
+2026-01-11,UPI/DR/572239932825/KIRANAKART TECHNOLOGIES/YESB/zepto@ybl/Payment,454,0,Groceries,0.85,False
+2026-01-12,UPI/DR/620502869322/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,40,0,Transport,0.96,False
+2026-01-12,UPI/DR/924279522586/ZEPTO/HDFC/zepto@ybl/Payment,678,0,Groceries,0.81,False
+2026-01-12,UPI/DR/434107810007/Mahesh Vada Pav/PYTM/9867012345@ybl/Payment,56,0,Food out,0.39,True
+2026-01-13,UPI/DR/595195247037/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-01-13,UPI/DR/862652389534/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-01-13,UPI/DR/266301570387/SURESH YADAV/HDFC/7738099876@paytm/Payment,55,0,Transport,0.92,False
+2026-01-13,UPI/DR/759495709150/ZEPTO/PYTM/zepto@ybl/Payment,897,0,Groceries,0.81,False
+2026-01-13,UPI/DR/789551482562/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,35,0,Food out,0.56,True
+2026-01-13,UPI/DR/777095012616/ROHAN DESAI/HDFC/8651924522@ybl/Payment,502,0,Transfers to friends,0.54,True
+2026-01-14,UPI/DR/964174268631/Santosh Tea/PYTM/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-01-14,UPI/DR/668446022018/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,111,0,Food out,0.95,False
+2026-01-14,UPI/DR/703036360605/ANI TECHNOLOGIES/SBIN/olacabs@hdfcbank/Payment,228,0,Transport,0.85,False
+2026-01-15,UPI/DR/654251342945/Zomato Ltd/HDFC/zomato@hdfcbank/Payment,196,0,Food delivery,0.84,False
+2026-01-15,UPI/DR/480511418103/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,31,0,Transport,0.96,False
+2026-01-16,UPI/DR/598614045064/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-01-16,UPI/DR/599895599090/Santosh Tea/PYTM/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-01-16,UPI/DR/184997526239/Uber/UTIB/uber@axisbank/Payment,149,0,Transport,0.93,False
+2026-01-16,UPI/DR/489446548365/ANI TECHNOLOGIES/ICIC/olacabs@hdfcbank/Payment,83,0,Transport,0.91,False
+2026-01-16,UPI/DR/833759214340/RAMESH AUTO/PYTM/7738099876@paytm/Payment,92,0,Transport,0.92,False
+2026-01-16,UPI/DR/519559703526/Jio Prepaid/ICIC/jio@sbi/Payment,299,0,Bills & recharge,0.45,False
+2026-01-17,UPI/DR/954861697796/Santosh Tea/YESB/9819011223@ybl/Payment,22,0,Food out,0.97,False
+2026-01-17,UPI/DR/911124464785/Canteen Somaiya/ICIC/somaiyacanteen@sbi/Payment,57,0,Food out,0.95,False
+2026-01-19,UPI/DR/842611057873/AMAZON PAY/SBIN/amazonpay@apl/Electricity bill,708,0,Bills & recharge,0.61,False
+2026-01-20,UPI/DR/116893400454/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,74,0,Food out,0.95,False
+2026-01-20,UPI/DR/219798141517/Uber/SBIN/uber@axisbank/Payment,268,0,Transport,0.87,False
+2026-01-20,UPI/DR/205173304821/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,43,0,Transport,0.96,False
+2026-01-21,UPI/DR/372268038608/Canteen Somaiya/ICIC/somaiyacanteen@sbi/Payment,54,0,Food out,0.95,False
+2026-01-21,UPI/DR/154030582002/OLA/HDFC/olacabs@hdfcbank/Payment,255,0,Transport,0.87,False
+2026-01-21,UPI/DR/803415746046/SURESH YADAV/HDFC/7738099876@paytm/Payment,98,0,Transport,0.92,False
+2026-01-21,UPI/DR/977872496411/AMAZON/UTIB/amazon@apl/Payment,1723,0,Shopping,0.83,False
+2026-01-21,UPI/DR/203601395965/NEHA JOSHI/ICIC/9098883167@ybl/notes,625,0,Transfers to friends,0.75,False
+2026-01-22,UPI/DR/285774306082/UBER INDIA/PYTM/uber@axisbank/Payment,417,0,Transport,0.86,False
+2026-01-22,UPI/DR/357951151897/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,49,0,Transport,0.96,False
+2026-01-23,UPI/DR/898784997043/Zomato Ltd/YESB/zomato@hdfcbank/Payment,309,0,Food delivery,0.91,False
+2026-01-23,UPI/DR/423998019364/RAMESH AUTO/HDFC/7738099876@paytm/Payment,26,0,Transport,0.92,False
+2026-01-23,UPI/DR/745220769246/BOOKMYSHOW/HDFC/bookmyshow@icici/Payment,315,0,Entertainment,0.74,False
+2026-01-24,UPI/DR/879874824486/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-01-24,UPI/DR/234036975395/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,123,0,Food out,0.95,False
+2026-01-24,UPI/DR/742354506075/RAMESH AUTO/PYTM/7738099876@paytm/Payment,77,0,Transport,0.92,False
+2026-01-24,UPI/DR/961840078981/AVENUE SUPERMARTS/YESB/dmart@hdfcbank/Payment,1090,0,Groceries,0.81,False
+2026-01-24,UPI/DR/397243375845/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,39,0,Food out,0.56,True
+2026-01-25,UPI/DR/156950925057/Amazon Seller Services/UTIB/amazon@apl/Payment,1076,0,Shopping,0.88,False
+2026-01-25,UPI/DR/241421664373/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,173,0,Transport,0.49,True
+2026-01-25,UPI/DR/503166911173/PAYTM/YESB/paytm@paytm/Mobile recharge,357,0,Bills & recharge,0.66,False
+2026-01-26,UPI/DR/580936123913/Santosh Tea/PYTM/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-01-26,UPI/DR/123475795051/PAYTM/SBIN/paytm@paytm/Mobile recharge,560,0,Bills & recharge,0.66,False
+2026-01-27,UPI/DR/732404001772/AMAZON/SBIN/amazon@apl/Payment,2232,0,Shopping,0.83,False
+2026-01-28,UPI/DR/336401999295/Swiggy Instamart/UTIB/swiggy@icici/Payment,275,0,Food delivery,0.88,False
+2026-01-28,UPI/DR/690390331530/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,150,0,Food out,0.95,False
+2026-01-29,UPI/DR/111915878881/ZOMATO/SBIN/zomato@hdfcbank/Payment,618,0,Food delivery,0.91,False
+2026-01-29,UPI/DR/423721110580/Santosh Tea/YESB/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-01-29,UPI/DR/343256322806/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-01-29,UPI/DR/392528839688/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,88,0,Food out,0.95,False
+2026-01-29,UPI/DR/714404667040/DMART/SBIN/dmart@hdfcbank/Payment,944,0,Groceries,0.8,False
+2026-01-29,UPI/DR/598068938363/BLINKIT/PYTM/blinkit@hdfcbank/Payment,127,0,Transport,0.49,True
+2026-01-30,UPI/DR/337230498387/Santosh Tea/HDFC/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-01-30,UPI/DR/826749006091/Santosh Tea/UTIB/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-01-30,UPI/DR/565302005744/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,51,0,Transport,0.96,False
+2026-01-31,UPI/DR/943082609554/Santosh Tea/HDFC/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-01-31,UPI/DR/185102664100/AVENUE SUPERMARTS/UTIB/dmart@hdfcbank/Payment,716,0,Groceries,0.83,False
+2026-02-01,UPI/DR/471123540601/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,122,0,Food out,0.95,False
+2026-02-01,UPI/DR/376153099919/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,35,0,Transport,0.96,False
+2026-02-01,UPI/DR/210793638533/SURESH YADAV/UTIB/7738099876@paytm/Payment,60,0,Transport,0.92,False
+2026-02-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-930253922422,0,8000,Income,0.74,False
+2026-02-03,UPI/DR/771485704294/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,117,0,Food out,0.95,False
+2026-02-03,UPI/DR/360168976369/MAHESH GUPTA/HDFC/9867012345@ybl/Payment,46,0,Food out,0.56,True
+2026-02-04,UPI/DR/799774582155/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,67,0,Food out,0.95,False
+2026-02-04,UPI/DR/916949809583/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,40,0,Transport,0.96,False
+2026-02-05,UPI/DR/788728963242/ANI TECHNOLOGIES/HDFC/olacabs@hdfcbank/Payment,178,0,Transport,0.91,False
+2026-02-05,UPI/DR/899774758390/Amazon Seller Services/PYTM/amazon@apl/Payment,2264,0,Shopping,0.88,False
+2026-02-05,UPI/DR/617939669682/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,54,0,Food out,0.39,True
+2026-02-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-209921255670,6500,0,Rent,0.67,False
+2026-02-06,UPI/DR/105522474510/RAMESH AUTO/SBIN/7738099876@paytm/Payment,47,0,Transport,0.92,False
+2026-02-06,UPI/DR/348521781329/BLINK COMMERCE/UTIB/blinkit@hdfcbank/Payment,276,0,Food delivery,0.36,True
+2026-02-07,UPI/DR/790413493395/Santosh Tea/HDFC/9819011223@ybl/Payment,25,0,Food out,0.97,False
+2026-02-07,UPI/DR/503064998452/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,60,0,Transport,0.96,False
+2026-02-07,UPI/DR/329289872820/RAMESH AUTO/YESB/7738099876@paytm/Payment,54,0,Transport,0.92,False
+2026-02-07,UPI/DR/818607142375/RAPIDO/HDFC/rapido@axisbank/Payment,149,0,Transport,0.49,True
+2026-02-08,UPI/DR/628452902943/ANI TECHNOLOGIES/YESB/olacabs@hdfcbank/Payment,142,0,Transport,0.91,False
+2026-02-09,UPI/DR/840828063111/Santosh Tea/SBIN/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-02-09,UPI/DR/398436117632/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,54,0,Transport,0.96,False
+2026-02-09,UPI/DR/296487856794/BLINKIT/PYTM/blinkit@hdfcbank/Payment,737,0,Food delivery,0.36,True
+2026-02-09,UPI/DR/976339462575/MAHESH GUPTA/YESB/9867012345@ybl/Payment,58,0,Food out,0.39,True
+2026-02-10,UPI/DR/311805032574/Santosh Tea/PYTM/9819011223@ybl/Payment,16,0,Food out,0.97,False
+2026-02-10,UPI/DR/658580447324/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,95,0,Food out,0.95,False
+2026-02-10,UPI/DR/109423040711/MMOPL METRO/YESB/mumbaimetro@icici/Payment,46,0,Transport,0.96,False
+2026-02-11,UPI/DR/998969839218/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,158,0,Food out,0.95,False
+2026-02-11,UPI/DR/394263023741/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,26,0,Transport,0.96,False
+2026-02-11,UPI/DR/253620349128/DMART/UTIB/dmart@hdfcbank/Payment,1005,0,Groceries,0.77,False
+2026-02-12,UPI/DR/354068252984/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,21,0,Food out,0.97,False
+2026-02-12,UPI/DR/885844522002/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,132,0,Food out,0.95,False
+2026-02-12,UPI/DR/158655668341/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,30,0,Transport,0.96,False
+2026-02-12,UPI/DR/564418014806/SURESH YADAV/ICIC/7738099876@paytm/Payment,88,0,Transport,0.92,False
+2026-02-13,UPI/DR/994334715533/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,53,0,Transport,0.96,False
+2026-02-13,UPI/DR/248916849833/ZEPTO/YESB/zepto@ybl/Payment,726,0,Groceries,0.81,False
+2026-02-13,UPI/DR/954026109985/PAYTM/HDFC/paytm@paytm/DTH recharge,265,0,Bills & recharge,0.7,False
+2026-02-14,UPI/DR/101364308461/Santosh Tea/YESB/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-02-14,UPI/DR/267709309427/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-02-15,UPI/DR/808822007872/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,53,0,Transport,0.96,False
+2026-02-15,UPI/DR/170881872675/SURESH YADAV/UTIB/7738099876@paytm/Payment,60,0,Transport,0.92,False
+2026-02-16,UPI/DR/514666665297/Santosh Tea/PYTM/9819011223@ybl/Payment,19,0,Food out,0.97,False
+2026-02-16,UPI/DR/612334602037/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,19,0,Food out,0.97,False
+2026-02-16,UPI/DR/878104462174/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,55,0,Food out,0.95,False
+2026-02-16,UPI/DR/775402362524/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,56,0,Transport,0.96,False
+2026-02-17,UPI/DR/689765982352/BUNDL TECHNOLOGIES/SBIN/swiggy@icici/Payment,368,0,Food delivery,0.89,False
+2026-02-17,UPI/DR/614417217275/Santosh Tea/ICIC/9819011223@ybl/Payment,32,0,Food out,0.97,False
+2026-02-17,UPI/DR/344924176687/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,140,0,Food out,0.95,False
+2026-02-18,UPI/DR/586347113040/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-02-18,UPI/DR/681153444398/MMOPL METRO/HDFC/mumbaimetro@icici/Payment,28,0,Transport,0.96,False
+2026-02-18,UPI/DR/953180032812/SURESH YADAV/UTIB/7738099876@paytm/Payment,88,0,Transport,0.92,False
+2026-02-19,UPI/DR/648084344436/BUNDL TECHNOLOGIES/SBIN/swiggy@icici/Payment,631,0,Food delivery,0.89,False
+2026-02-19,UPI/DR/678129389102/AMIT PATIL/PYTM/8754269702@ybl/trip,1053,0,Transfers to friends,0.82,False
+2026-02-20,UPI/DR/339853765480/zomato online/HDFC/zomato@hdfcbank/Payment,248,0,Food delivery,0.87,False
+2026-02-20,UPI/DR/554137908700/UBER INDIA/PYTM/uber@axisbank/Payment,240,0,Transport,0.86,False
+2026-02-20,UPI/DR/870806675996/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,29,0,Transport,0.96,False
+2026-02-20,UPI/DR/873817740036/ZEPTO/HDFC/zepto@ybl/Payment,671,0,Groceries,0.81,False
+2026-02-20,UPI/DR/194940812745/NETFLIX/SBIN/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-02-20,UPI/DR/502896524273/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,42,0,Food out,0.56,True
+2026-02-21,UPI/DR/377723388431/SWIGGY/YESB/swiggy@icici/Payment,256,0,Food delivery,0.91,False
+2026-02-21,UPI/DR/114926803279/Santosh Tea/PYTM/9819011223@ybl/Payment,38,0,Food out,0.97,False
+2026-02-21,UPI/DR/990868441433/NETFLIX/PYTM/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-02-22,UPI/DR/293459606951/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-02-22,UPI/DR/772511234966/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,36,0,Transport,0.96,False
+2026-02-23,UPI/DR/742870407392/Zomato Ltd/UTIB/zomato@hdfcbank/Payment,519,0,Food delivery,0.91,False
+2026-02-23,UPI/DR/766898655194/Santosh Tea/ICIC/9819011223@ybl/Payment,37,0,Food out,0.97,False
+2026-02-23,UPI/DR/819904326462/MMOPL METRO/HDFC/mumbaimetro@icici/Payment,60,0,Transport,0.96,False
+2026-02-23,UPI/DR/350331545192/RAMESH AUTO/YESB/7738099876@paytm/Payment,65,0,Transport,0.92,False
+2026-02-23,UPI/DR/206523440571/ZEPTO/YESB/zepto@ybl/Payment,438,0,Groceries,0.81,False
+2026-02-23,UPI/DR/325596683120/RAPIDO/ICIC/rapido@axisbank/Payment,97,0,Transport,0.49,True
+2026-02-24,UPI/DR/706870415995/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,41,0,Transport,0.96,False
+2026-02-24,UPI/DR/646551554950/BLINKIT/HDFC/blinkit@hdfcbank/Payment,745,0,Food delivery,0.36,True
+2026-02-25,UPI/DR/285379596832/BUNDL TECHNOLOGIES/HDFC/swiggy@icici/Payment,336,0,Food delivery,0.89,False
+2026-02-25,UPI/DR/146086386768/UBER INDIA/ICIC/uber@axisbank/Payment,128,0,Transport,0.91,False
+2026-02-26,UPI/DR/278906211446/zomato online/UTIB/zomato@hdfcbank/Payment,674,0,Food delivery,0.87,False
+2026-02-26,UPI/DR/669423718238/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-02-26,UPI/DR/680154896857/Santosh Tea/PYTM/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-02-26,UPI/DR/858686106042/NETFLIX/PYTM/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-02-27,UPI/DR/492972445611/Zomato Ltd/UTIB/zomato@hdfcbank/Payment,438,0,Food delivery,0.91,False
+2026-02-27,UPI/DR/175722336277/Canteen Somaiya/PYTM/somaiyacanteen@sbi/Payment,135,0,Food out,0.95,False
+2026-02-27,UPI/DR/591917425588/UBER INDIA/YESB/uber@axisbank/Payment,143,0,Transport,0.91,False
+2026-02-27,UPI/DR/893551476024/SPOTIFY INDIA/YESB/spotify@icici/Payment,119,0,Transport,0.55,True
+2026-02-28,UPI/DR/169189056067/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,25,0,Food out,0.97,False
+2026-02-28,UPI/DR/705537991457/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,106,0,Food out,0.95,False
+2026-02-28,UPI/DR/627606658331/KIRANAKART TECHNOLOGIES/PYTM/zepto@ybl/Payment,774,0,Groceries,0.85,False
+2026-02-28,UPI/DR/928108654560/Amazon Pay India/ICIC/amazonpay@apl/Payment,1785,0,Shopping,0.57,True
+2026-03-01,UPI/DR/352897537019/Uber/YESB/uber@axisbank/Payment,140,0,Transport,0.93,False
+2026-03-01,UPI/DR/967034247874/SURESH YADAV/SBIN/7738099876@paytm/Payment,34,0,Transport,0.92,False
+2026-03-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-907682233574,0,8000,Income,0.74,False
+2026-03-02,UPI/DR/495616520625/UBER INDIA/HDFC/uber@axisbank/Payment,379,0,Transport,0.86,False
+2026-03-02,UPI/DR/911987044785/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,60,0,Transport,0.96,False
+2026-03-02,UPI/DR/632735045498/SURESH YADAV/UTIB/7738099876@paytm/Payment,107,0,Transport,0.92,False
+2026-03-02,UPI/DR/906962898352/ROPPEN TRANSPORTATION/UTIB/rapido@axisbank/Payment,156,0,Transport,0.49,True
+2026-03-02,UPI/DR/791498457842/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,20,0,Food out,0.56,True
+2026-03-04,UPI/DR/178048102874/SWIGGY/SBIN/swiggy@icici/Payment,324,0,Food delivery,0.91,False
+2026-03-05,UPI/DR/556377758716/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-03-05,UPI/DR/666371903671/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,56,0,Food out,0.95,False
+2026-03-05,UPI/DR/617191800935/Uber/YESB/uber@axisbank/Payment,179,0,Transport,0.93,False
+2026-03-05,UPI/DR/105483252371/RAMESH AUTO/UTIB/7738099876@paytm/Payment,37,0,Transport,0.92,False
+2026-03-05,UPI/DR/778279445661/BLINKIT/SBIN/blinkit@hdfcbank/Payment,346,0,Food delivery,0.36,True
+2026-03-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-861176777171,6500,0,Rent,0.67,False
+2026-03-06,UPI/DR/274789317794/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,36,0,Food out,0.56,True
+2026-03-07,UPI/DR/588750689957/Santosh Tea/UTIB/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-03-07,UPI/DR/389709125788/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-03-07,UPI/DR/904356585778/Uber/PYTM/uber@axisbank/Payment,225,0,Transport,0.87,False
+2026-03-07,UPI/DR/204240037062/RAMESH AUTO/HDFC/7738099876@paytm/Payment,63,0,Transport,0.92,False
+2026-03-07,UPI/DR/795424840432/KIRANAKART TECHNOLOGIES/PYTM/zepto@ybl/Payment,589,0,Groceries,0.85,False
+2026-03-07,UPI/DR/842248696950/Mahesh Vada Pav/PYTM/9867012345@ybl/Payment,46,0,Food out,0.56,True
+2026-03-08,UPI/DR/608267098479/UBER INDIA/SBIN/uber@axisbank/Payment,127,0,Transport,0.91,False
+2026-03-08,UPI/DR/786210439816/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,34,0,Transport,0.96,False
+2026-03-08,UPI/DR/584680751973/BLINKIT/YESB/blinkit@hdfcbank/Payment,745,0,Food delivery,0.36,True
+2026-03-09,UPI/DR/254328762193/BUNDL TECHNOLOGIES/PYTM/swiggy@icici/Payment,336,0,Food delivery,0.89,False
+2026-03-09,UPI/DR/148328139665/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,54,0,Food out,0.95,False
+2026-03-09,UPI/DR/704817892529/ANI TECHNOLOGIES/SBIN/olacabs@hdfcbank/Payment,232,0,Transport,0.85,False
+2026-03-09,UPI/DR/517923416002/RAMESH AUTO/ICIC/7738099876@paytm/Payment,88,0,Transport,0.92,False
+2026-03-10,UPI/DR/801136977311/UBER INDIA/SBIN/uber@axisbank/Payment,316,0,Transport,0.86,False
+2026-03-10,UPI/DR/236328728438/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,56,0,Transport,0.96,False
+2026-03-10,UPI/DR/473928411688/SURESH YADAV/SBIN/7738099876@paytm/Payment,111,0,Transport,0.92,False
+2026-03-10,UPI/DR/414632888699/Mahesh Vada Pav/UTIB/9867012345@ybl/Payment,50,0,Food out,0.56,True
+2026-03-11,UPI/DR/127378957903/BUNDL TECHNOLOGIES/YESB/swiggy@icici/Payment,436,0,Food delivery,0.89,False
+2026-03-11,UPI/DR/542607538210/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,116,0,Food out,0.95,False
+2026-03-11,UPI/DR/665892880879/BLINKIT/HDFC/blinkit@hdfcbank/Payment,900,0,Food delivery,0.36,True
+2026-03-12,UPI/DR/706783189588/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,32,0,Food out,0.97,False
+2026-03-12,UPI/DR/730019405053/OLA/UTIB/olacabs@hdfcbank/Payment,115,0,Transport,0.92,False
+2026-03-12,UPI/DR/959613836454/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,47,0,Transport,0.96,False
+2026-03-13,UPI/DR/646641877846/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,55,0,Transport,0.96,False
+2026-03-13,UPI/DR/242912785652/NETFLIX/SBIN/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-03-14,UPI/DR/144343052642/SWIGGY/HDFC/swiggy@icici/Payment,370,0,Food delivery,0.91,False
+2026-03-14,UPI/DR/642531792789/zomato online/YESB/zomato@hdfcbank/Payment,249,0,Food delivery,0.87,False
+2026-03-14,UPI/DR/194102979672/UBER INDIA/YESB/uber@axisbank/Payment,218,0,Transport,0.86,False
+2026-03-14,UPI/DR/590366918098/RAPIDO/PYTM/rapido@axisbank/Payment,65,0,Transport,0.49,True
+2026-03-15,UPI/DR/495392868450/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,111,0,Food out,0.95,False
+2026-03-15,UPI/DR/190965746673/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,37,0,Transport,0.96,False
+2026-03-15,UPI/DR/883912754196/NEHA JOSHI/ICIC/7009495901@ybl/notes,1089,0,Transfers to friends,0.8,False
+2026-03-16,UPI/DR/894802996112/SWIGGY/HDFC/swiggy@icici/Payment,375,0,Food delivery,0.91,False
+2026-03-16,UPI/DR/787633287369/Santosh Tea/SBIN/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-03-16,UPI/DR/876425155299/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,52,0,Transport,0.96,False
+2026-03-16,UPI/DR/375041150550/Mahesh Vada Pav/YESB/9867012345@ybl/Payment,29,0,Food out,0.56,True
+2026-03-17,UPI/DR/414627683360/Swiggy Instamart/UTIB/swiggy@icici/Payment,584,0,Food delivery,0.88,False
+2026-03-18,UPI/DR/840888271033/Santosh Tea/PYTM/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-03-18,UPI/DR/784978430721/Santosh Tea/ICIC/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-03-18,UPI/DR/644849234666/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,153,0,Food out,0.95,False
+2026-03-18,UPI/DR/688699377879/RAPIDO/UTIB/rapido@axisbank/Payment,51,0,Transport,0.49,True
+2026-03-18,UPI/DR/320814295136/AMAZON PAY/SBIN/amazonpay@apl/Electricity bill,271,0,Bills & recharge,0.61,False
+2026-03-19,UPI/DR/101398403550/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-03-19,UPI/DR/131467801735/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,111,0,Food out,0.95,False
+2026-03-20,UPI/DR/484359100037/Canteen Somaiya/ICIC/somaiyacanteen@sbi/Payment,58,0,Food out,0.95,False
+2026-03-20,UPI/DR/170413186851/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,36,0,Transport,0.96,False
+2026-03-20,UPI/DR/164636486204/MAHESH GUPTA/YESB/9867012345@ybl/Payment,40,0,Food out,0.56,True
+2026-03-20,UPI/DR/562986704258/KARAN KAPOOR/HDFC/8158012938@ybl/Payment,426,0,Transfers to friends,0.24,True
+2026-03-21,UPI/DR/632975946987/SOMAIYA CANTEEN/PYTM/somaiyacanteen@sbi/Payment,108,0,Food out,0.95,False
+2026-03-21,UPI/DR/725480842416/MYNTRA/UTIB/myntra@icici/Payment,1904,0,Shopping,0.76,False
+2026-03-22,UPI/DR/299001040350/Apollo Pharmacies Ltd/SBIN/apollo@axisbank/Payment,581,0,Health,0.36,False
+2026-03-22,UPI/DR/995844459171/NEHA JOSHI/UTIB/8409718159@ybl/Payment,1329,0,Transfers to friends,0.68,False
+2026-03-23,UPI/DR/379606598256/RAMESH AUTO/YESB/7738099876@paytm/Payment,77,0,Transport,0.92,False
+2026-03-23,UPI/DR/382897794015/BLINK COMMERCE/UTIB/blinkit@hdfcbank/Payment,462,0,Food delivery,0.36,True
+2026-03-24,UPI/DR/511819934665/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-03-24,UPI/DR/999854042922/Santosh Tea/PYTM/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-03-24,UPI/DR/422542241741/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,59,0,Transport,0.96,False
+2026-03-25,UPI/DR/671240721755/Swiggy Instamart/SBIN/swiggy@icici/Payment,420,0,Food delivery,0.88,False
+2026-03-25,UPI/DR/992891309504/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-03-25,UPI/DR/231370351693/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,42,0,Transport,0.96,False
+2026-03-25,UPI/DR/729011633497/RAMESH AUTO/HDFC/7738099876@paytm/Payment,33,0,Transport,0.92,False
+2026-03-25,UPI/DR/773154275363/MAHESH GUPTA/HDFC/9867012345@ybl/Payment,37,0,Food out,0.56,True
+2026-03-26,UPI/DR/396364368552/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,32,0,Food out,0.97,False
+2026-03-26,UPI/DR/651246673957/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,32,0,Food out,0.97,False
+2026-03-26,UPI/DR/651037950479/AMAZON PAY/ICIC/amazonpay@apl/Gas bill,1588,0,Bills & recharge,0.64,False
+2026-03-27,UPI/DR/957943573388/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,141,0,Food out,0.95,False
+2026-03-27,UPI/DR/705806371149/RAMESH AUTO/UTIB/7738099876@paytm/Payment,101,0,Transport,0.92,False
+2026-03-27,UPI/DR/410009383563/KIRANAKART TECHNOLOGIES/HDFC/zepto@ybl/Payment,445,0,Groceries,0.85,False
+2026-03-28,UPI/DR/743117883918/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-03-28,UPI/DR/579941586187/Santosh Tea/PYTM/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-03-28,UPI/DR/675298808030/Apollo Pharmacies Ltd/ICIC/apollo@axisbank/Payment,229,0,Health,0.36,False
+2026-03-29,UPI/DR/777797681963/zomato online/SBIN/zomato@hdfcbank/Payment,384,0,Food delivery,0.87,False
+2026-03-29,UPI/DR/902827358532/Santosh Tea/PYTM/9819011223@ybl/Payment,16,0,Food out,0.97,False
+2026-03-29,UPI/DR/125676772144/ANI TECHNOLOGIES/PYTM/olacabs@hdfcbank/Payment,351,0,Transport,0.85,False
+2026-03-29,UPI/DR/546500445067/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,24,0,Transport,0.96,False
+2026-03-29,UPI/DR/371426455220/BLINK COMMERCE/YESB/blinkit@hdfcbank/Payment,154,0,Transport,0.49,True
+2026-03-30,UPI/DR/962901667571/Santosh Tea/YESB/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-03-30,UPI/DR/163223167569/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-03-30,UPI/DR/879667184773/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,28,0,Transport,0.96,False
+2026-03-30,UPI/DR/796966371593/DMART/SBIN/dmart@hdfcbank/Payment,493,0,Groceries,0.8,False
+2026-03-30,UPI/DR/813945924821/BLINK COMMERCE/YESB/blinkit@hdfcbank/Payment,147,0,Transport,0.49,True
+2026-03-31,UPI/DR/264011380149/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,118,0,Food out,0.95,False
+2026-03-31,UPI/DR/719766264979/UBER INDIA/UTIB/uber@axisbank/Payment,398,0,Transport,0.86,False
+2026-03-31,UPI/DR/562787973961/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,49,0,Transport,0.96,False
+2026-04-01,UPI/DR/415258112837/BUNDL TECHNOLOGIES/UTIB/swiggy@icici/Payment,295,0,Food delivery,0.89,False
+2026-04-01,UPI/DR/265103012221/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,38,0,Food out,0.97,False
+2026-04-01,UPI/DR/936111866503/Santosh Tea/YESB/9819011223@ybl/Payment,38,0,Food out,0.97,False
+2026-04-01,UPI/DR/626751151416/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,43,0,Food out,0.97,False
+2026-04-01,UPI/DR/288053530859/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,28,0,Transport,0.96,False
+2026-04-01,UPI/DR/717568763458/APOLLO PHARMACY/PYTM/apollo@axisbank/Payment,643,0,Health,0.42,False
+2026-04-01,UPI/DR/285508270053/RELIANCE JIO/ICIC/jio@sbi/Payment,299,0,Bills & recharge,0.58,False
+2026-04-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-492023494215,0,8000,Income,0.74,False
+2026-04-02,UPI/DR/780751294348/UBER INDIA/ICIC/uber@axisbank/Payment,312,0,Transport,0.86,False
+2026-04-03,UPI/DR/497205016270/SWIGGY/YESB/swiggy@icici/Payment,483,0,Food delivery,0.91,False
+2026-04-03,UPI/DR/515255161440/NETFLIX/UTIB/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-04-04,UPI/DR/727140603213/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-04-04,UPI/DR/421104787847/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-04-04,UPI/DR/513195240862/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,60,0,Transport,0.96,False
+2026-04-04,UPI/DR/624277601081/Amazon Seller Services/HDFC/amazon@apl/Payment,963,0,Shopping,0.75,False
+2026-04-05,UPI/DR/352766858149/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,59,0,Transport,0.96,False
+2026-04-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-352729849833,6500,0,Rent,0.67,False
+2026-04-06,UPI/DR/915839879469/Santosh Tea/SBIN/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-04-06,UPI/DR/395906058472/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,75,0,Food out,0.95,False
+2026-04-06,UPI/DR/239031609128/ROPPEN TRANSPORTATION/HDFC/rapido@axisbank/Payment,182,0,Transport,0.49,True
+2026-04-07,UPI/DR/715289535104/UBER INDIA/HDFC/uber@axisbank/Payment,403,0,Transport,0.86,False
+2026-04-07,UPI/DR/844703769642/RAMESH AUTO/ICIC/7738099876@paytm/Payment,106,0,Transport,0.92,False
+2026-04-07,UPI/DR/885833109442/BLINK COMMERCE/UTIB/blinkit@hdfcbank/Payment,842,0,Food delivery,0.36,True
+2026-04-08,UPI/DR/504830773222/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,32,0,Food out,0.97,False
+2026-04-08,UPI/DR/143246698002/Santosh Tea/SBIN/9819011223@ybl/Payment,32,0,Food out,0.97,False
+2026-04-08,UPI/DR/132307384496/Canteen Somaiya/ICIC/somaiyacanteen@sbi/Payment,127,0,Food out,0.95,False
+2026-04-08,UPI/DR/338765177407/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,49,0,Transport,0.96,False
+2026-04-08,UPI/DR/109898648757/NETFLIX/PYTM/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-04-08,UPI/DR/453508442027/PAYTM/ICIC/paytm@paytm/Mobile recharge,568,0,Bills & recharge,0.66,False
+2026-04-09,UPI/DR/866359290105/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,28,0,Food out,0.97,False
+2026-04-09,UPI/DR/970554747437/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,142,0,Food out,0.95,False
+2026-04-10,UPI/DR/358904020720/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-04-10,UPI/DR/869654302139/Santosh Tea/UTIB/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-04-10,UPI/DR/988300812216/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,96,0,Food out,0.95,False
+2026-04-10,UPI/DR/387320569573/ANI TECHNOLOGIES/PYTM/olacabs@hdfcbank/Payment,247,0,Transport,0.85,False
+2026-04-10,UPI/DR/955845309366/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,41,0,Transport,0.96,False
+2026-04-10,UPI/DR/492556544881/SURESH YADAV/SBIN/7738099876@paytm/Payment,26,0,Transport,0.92,False
+2026-04-10,UPI/DR/139438174415/AMAZON/ICIC/amazon@apl/Payment,3257,0,Shopping,0.83,False
+2026-04-10,UPI/DR/346754246490/MAHESH GUPTA/PYTM/9867012345@ybl/Payment,59,0,Food out,0.39,True
+2026-04-11,UPI/DR/732660365386/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-04-11,UPI/DR/902549047379/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-04-11,UPI/DR/205738038026/UBER INDIA/ICIC/uber@axisbank/Payment,392,0,Transport,0.86,False
+2026-04-11,UPI/DR/372842841164/MYNTRA/HDFC/myntra@icici/Payment,1225,0,Shopping,0.76,False
+2026-04-11,UPI/DR/491438122681/NEHA JOSHI/ICIC/8958836766@ybl/trip,953,0,Transfers to friends,0.74,False
+2026-04-12,UPI/DR/495620591889/ZOMATO/ICIC/zomato@hdfcbank/Payment,151,0,Food delivery,0.82,False
+2026-04-12,UPI/DR/274900927217/BLINK COMMERCE/UTIB/blinkit@hdfcbank/Payment,197,0,Transport,0.49,True
+2026-04-13,UPI/DR/962033613596/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,38,0,Transport,0.96,False
+2026-04-13,UPI/DR/823602742769/SURESH YADAV/YESB/7738099876@paytm/Payment,103,0,Transport,0.92,False
+2026-04-14,UPI/DR/927787607762/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,99,0,Food out,0.95,False
+2026-04-14,UPI/DR/344851285501/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,50,0,Transport,0.96,False
+2026-04-15,UPI/DR/375248230363/ZOMATO/HDFC/zomato@hdfcbank/Payment,681,0,Food delivery,0.91,False
+2026-04-15,UPI/DR/685298847848/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-04-15,UPI/DR/958339752929/Santosh Tea/UTIB/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-04-15,UPI/DR/621497745166/MAHESH GUPTA/ICIC/9867012345@ybl/Payment,52,0,Food out,0.39,True
+2026-04-16,UPI/DR/283646651882/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,33,0,Food out,0.97,False
+2026-04-17,UPI/DR/352353990300/BUNDL TECHNOLOGIES/YESB/swiggy@icici/Payment,543,0,Food delivery,0.89,False
+2026-04-17,UPI/DR/383577657061/Zomato Ltd/SBIN/zomato@hdfcbank/Payment,645,0,Food delivery,0.91,False
+2026-04-17,UPI/DR/987784055284/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-04-17,UPI/DR/870322396087/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-04-17,UPI/DR/177769833114/RAMESH AUTO/YESB/7738099876@paytm/Payment,96,0,Transport,0.92,False
+2026-04-17,UPI/DR/995708657470/Myntra Designs/UTIB/myntra@icici/Payment,922,0,Shopping,0.46,False
+2026-04-17,UPI/DR/623688699520/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,45,0,Food out,0.56,True
+2026-04-18,UPI/DR/659916402739/UBER INDIA/HDFC/uber@axisbank/Payment,159,0,Transport,0.91,False
+2026-04-18,UPI/DR/275205472288/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,52,0,Transport,0.96,False
+2026-04-18,UPI/DR/216792198438/AVENUE SUPERMARTS/YESB/dmart@hdfcbank/Payment,1462,0,Groceries,0.81,False
+2026-04-19,UPI/DR/560424618692/Canteen Somaiya/PYTM/somaiyacanteen@sbi/Payment,130,0,Food out,0.95,False
+2026-04-20,UPI/DR/962099918957/SWIGGY/YESB/swiggy@icici/Payment,556,0,Food delivery,0.91,False
+2026-04-20,UPI/DR/365816211808/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,120,0,Food out,0.95,False
+2026-04-20,UPI/DR/280040840878/BOOKMYSHOW/HDFC/bookmyshow@icici/Payment,763,0,Entertainment,0.74,False
+2026-04-20,UPI/DR/344552618817/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,187,0,Transport,0.49,True
+2026-04-21,UPI/DR/753194750091/Uber/PYTM/uber@axisbank/Payment,410,0,Transport,0.87,False
+2026-04-21,UPI/DR/866046671751/RAPIDO/ICIC/rapido@axisbank/Payment,51,0,Transport,0.49,True
+2026-04-21,UPI/DR/916184928391/PAYTM/UTIB/paytm@paytm/Mobile recharge,447,0,Bills & recharge,0.66,False
+2026-04-22,UPI/DR/476760008696/Canteen Somaiya/PYTM/somaiyacanteen@sbi/Payment,155,0,Food out,0.95,False
+2026-04-22,UPI/DR/950709508225/Mahesh Vada Pav/SBIN/9867012345@ybl/Payment,30,0,Food out,0.56,True
+2026-04-23,UPI/DR/983084529751/zomato online/ICIC/zomato@hdfcbank/Payment,648,0,Food delivery,0.87,False
+2026-04-23,UPI/DR/803668385175/Santosh Tea/UTIB/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-04-23,UPI/DR/290120700264/SOMAIYA CANTEEN/ICIC/somaiyacanteen@sbi/Payment,61,0,Food out,0.95,False
+2026-04-23,UPI/DR/138205986432/Uber/YESB/uber@axisbank/Payment,213,0,Transport,0.87,False
+2026-04-23,UPI/DR/235898226930/ROPPEN TRANSPORTATION/ICIC/rapido@axisbank/Payment,170,0,Transport,0.49,True
+2026-04-23,UPI/DR/254220446307/Mahesh Vada Pav/UTIB/9867012345@ybl/Payment,24,0,Food out,0.56,True
+2026-04-25,UPI/DR/575766572579/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,47,0,Transport,0.96,False
+2026-04-25,UPI/DR/380327859897/RAMESH AUTO/HDFC/7738099876@paytm/Payment,90,0,Transport,0.92,False
+2026-04-25,UPI/DR/707450876838/Mahesh Vada Pav/YESB/9867012345@ybl/Payment,49,0,Food out,0.56,True
+2026-04-26,UPI/DR/863583451511/SWIGGY/HDFC/swiggy@icici/Payment,596,0,Food delivery,0.91,False
+2026-04-26,UPI/DR/220372085649/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,28,0,Transport,0.96,False
+2026-04-26,UPI/DR/563779274665/BLINKIT/ICIC/blinkit@hdfcbank/Payment,422,0,Food delivery,0.36,True
+2026-04-27,UPI/DR/945461127023/Santosh Tea/PYTM/9819011223@ybl/Payment,25,0,Food out,0.97,False
+2026-04-27,UPI/DR/474230692472/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,22,0,Transport,0.96,False
+2026-04-27,UPI/DR/953822481357/KIRANAKART TECHNOLOGIES/ICIC/zepto@ybl/Payment,844,0,Groceries,0.85,False
+2026-04-28,UPI/DR/393313524320/Santosh Tea/ICIC/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-04-28,UPI/DR/454580836353/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,141,0,Food out,0.95,False
+2026-04-28,UPI/DR/282727120989/ANI TECHNOLOGIES/ICIC/olacabs@hdfcbank/Payment,179,0,Transport,0.91,False
+2026-04-29,UPI/DR/864407044441/SWIGGY/UTIB/swiggy@icici/Payment,465,0,Food delivery,0.91,False
+2026-04-29,UPI/DR/396198458568/Santosh Tea/SBIN/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-04-29,UPI/DR/769158195710/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-04-29,UPI/DR/540008095413/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,65,0,Transport,0.49,True
+2026-04-30,UPI/DR/546253879295/Santosh Tea/SBIN/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-04-30,UPI/DR/548630940167/Uber/SBIN/uber@axisbank/Payment,315,0,Transport,0.87,False
+2026-04-30,UPI/DR/509124390834/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,30,0,Transport,0.96,False
+2026-04-30,UPI/DR/318227162055/Jio Prepaid/UTIB/jio@sbi/Payment,299,0,Bills & recharge,0.45,False
+2026-05-01,UPI/DR/283708853980/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,157,0,Food out,0.95,False
+2026-05-01,UPI/DR/890860679859/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,59,0,Transport,0.96,False
+2026-05-01,UPI/DR/715910197726/KIRANAKART TECHNOLOGIES/PYTM/zepto@ybl/Payment,607,0,Groceries,0.85,False
+2026-05-01,UPI/DR/883909047852/ISHA MENON/YESB/7904850331@ybl/notes,148,0,Transfers to friends,0.41,True
+2026-05-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-214471754962,0,8000,Income,0.74,False
+2026-05-02,UPI/DR/181054016874/Swiggy Instamart/HDFC/swiggy@icici/Payment,622,0,Food delivery,0.88,False
+2026-05-03,UPI/DR/583359348388/SWIGGY/UTIB/swiggy@icici/Payment,548,0,Food delivery,0.91,False
+2026-05-03,UPI/DR/350375467938/SOMAIYA CANTEEN/ICIC/somaiyacanteen@sbi/Payment,76,0,Food out,0.95,False
+2026-05-03,UPI/DR/392942320679/Myntra Designs/SBIN/myntra@icici/Payment,957,0,Shopping,0.46,False
+2026-05-03,UPI/DR/914590742372/AMIT PATIL/PYTM/9649557924@ybl/trip,1082,0,Transfers to friends,0.82,False
+2026-05-04,UPI/DR/254444374226/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,150,0,Food out,0.95,False
+2026-05-04,UPI/DR/855644045238/UBER INDIA/YESB/uber@axisbank/Payment,103,0,Transport,0.91,False
+2026-05-04,UPI/DR/410771854151/SURESH YADAV/PYTM/7738099876@paytm/Payment,119,0,Transport,0.92,False
+2026-05-05,UPI/DR/258355420001/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-05-05,UPI/DR/491182460830/RAPIDO/HDFC/rapido@axisbank/Payment,161,0,Transport,0.49,True
+2026-05-05,UPI/DR/119355032179/AMAZON PAY/ICIC/amazonpay@apl/Order,1187,0,Shopping,0.62,False
+2026-05-05,UPI/DR/584178065117/KARAN KAPOOR/ICIC/7812159669@ybl/trip,1371,0,Transfers to friends,0.61,False
+2026-05-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-775943821363,6500,0,Rent,0.67,False
+2026-05-06,UPI/DR/342512847086/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,147,0,Food out,0.95,False
+2026-05-06,UPI/DR/523252385472/Uber/HDFC/uber@axisbank/Payment,91,0,Transport,0.93,False
+2026-05-06,UPI/DR/724225436820/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,58,0,Transport,0.96,False
+2026-05-06,UPI/DR/650740170453/RAMESH AUTO/SBIN/7738099876@paytm/Payment,114,0,Transport,0.92,False
+2026-05-06,UPI/DR/913898975621/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,32,0,Food out,0.56,True
+2026-05-07,UPI/DR/692402791586/RAPIDO/PYTM/rapido@axisbank/Payment,62,0,Transport,0.49,True
+2026-05-07,UPI/DR/716225829185/Mahesh Vada Pav/YESB/9867012345@ybl/Payment,27,0,Food out,0.56,True
+2026-05-07,UPI/DR/461741782355/KARAN KAPOOR/YESB/7708348069@ybl/notes,1363,0,Transfers to friends,0.69,False
+2026-05-08,UPI/DR/650740106435/Canteen Somaiya/ICIC/somaiyacanteen@sbi/Payment,55,0,Food out,0.95,False
+2026-05-10,UPI/DR/959450225552/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,33,0,Transport,0.96,False
+2026-05-10,UPI/DR/182495153589/DMART/ICIC/dmart@hdfcbank/Payment,2079,0,Groceries,0.77,False
+2026-05-10,UPI/DR/264644236123/BLINK COMMERCE/UTIB/blinkit@hdfcbank/Payment,796,0,Food delivery,0.36,True
+2026-05-11,UPI/DR/363277591866/SOMAIYA CANTEEN/ICIC/somaiyacanteen@sbi/Payment,101,0,Food out,0.95,False
+2026-05-11,UPI/DR/903944234343/AMIT PATIL/HDFC/9009110194@ybl/Payment,1336,0,Transfers to friends,0.77,False
+2026-05-12,UPI/DR/793341780652/SOMAIYA CANTEEN/UTIB/somaiyacanteen@sbi/Payment,61,0,Food out,0.95,False
+2026-05-12,UPI/DR/906018890229/ANI TECHNOLOGIES/ICIC/olacabs@hdfcbank/Payment,362,0,Transport,0.85,False
+2026-05-13,UPI/DR/340419790656/Santosh Tea/YESB/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-05-13,UPI/DR/580524401728/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,22,0,Transport,0.96,False
+2026-05-13,UPI/DR/474590045038/RAHUL SHAH/HDFC/9786823725@ybl/notes,254,0,Transfers to friends,0.78,False
+2026-05-14,UPI/DR/200224056337/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,28,0,Transport,0.96,False
+2026-05-15,UPI/DR/706966704652/BUNDL TECHNOLOGIES/ICIC/swiggy@icici/Payment,530,0,Food delivery,0.89,False
+2026-05-15,UPI/DR/369515950650/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,48,0,Transport,0.96,False
+2026-05-15,UPI/DR/907014844365/MAHESH GUPTA/YESB/9867012345@ybl/Payment,50,0,Food out,0.56,True
+2026-05-16,UPI/DR/487666529541/Santosh Tea/ICIC/9819011223@ybl/Payment,33,0,Food out,0.97,False
+2026-05-16,UPI/DR/245268809062/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,84,0,Food out,0.95,False
+2026-05-16,UPI/DR/803780277790/UBER INDIA/SBIN/uber@axisbank/Payment,216,0,Transport,0.86,False
+2026-05-16,UPI/DR/287828886405/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,57,0,Transport,0.96,False
+2026-05-16,UPI/DR/119675318216/AMAZON/HDFC/amazon@apl/Payment,1575,0,Shopping,0.83,False
+2026-05-16,UPI/DR/170076933578/RAPIDO/PYTM/rapido@axisbank/Payment,176,0,Transport,0.49,True
+2026-05-16,UPI/DR/428335706738/PAYTM/PYTM/paytm@paytm/Mobile recharge,150,0,Bills & recharge,0.54,True
+2026-05-17,UPI/DR/373017907691/ROPPEN TRANSPORTATION/HDFC/rapido@axisbank/Payment,61,0,Transport,0.49,True
+2026-05-18,UPI/DR/388374199887/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,47,0,Transport,0.96,False
+2026-05-18,UPI/DR/506106012078/ZEPTO/ICIC/zepto@ybl/Payment,697,0,Groceries,0.81,False
+2026-05-18,UPI/DR/248203421513/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,199,0,Transport,0.49,True
+2026-05-19,UPI/DR/160959516250/Bigtree Entertainment/UTIB/bookmyshow@icici/Payment,268,0,Entertainment,0.66,False
+2026-05-19,UPI/DR/577557452452/BLINKIT/HDFC/blinkit@hdfcbank/Payment,435,0,Food delivery,0.36,True
+2026-05-19,UPI/DR/909320194440/ROPPEN TRANSPORTATION/ICIC/rapido@axisbank/Payment,49,0,Food out,0.45,True
+2026-05-20,UPI/DR/808582385992/Zomato Ltd/HDFC/zomato@hdfcbank/Payment,201,0,Food delivery,0.91,False
+2026-05-20,UPI/DR/283849567306/Uber/UTIB/uber@axisbank/Payment,383,0,Transport,0.87,False
+2026-05-20,UPI/DR/507622314779/ANI TECHNOLOGIES/UTIB/olacabs@hdfcbank/Payment,282,0,Transport,0.85,False
+2026-05-20,UPI/DR/655999783594/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,57,0,Transport,0.96,False
+2026-05-21,UPI/DR/628208127520/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-05-21,UPI/DR/711402599988/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,35,0,Transport,0.96,False
+2026-05-21,UPI/DR/533426464158/Amazon Seller Services/YESB/amazon@apl/Payment,1067,0,Shopping,0.88,False
+2026-05-21,UPI/DR/615314986626/RAPIDO/UTIB/rapido@axisbank/Payment,79,0,Transport,0.49,True
+2026-05-22,UPI/DR/573097434827/Zomato Ltd/UTIB/zomato@hdfcbank/Payment,350,0,Food delivery,0.91,False
+2026-05-22,UPI/DR/545340904661/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,119,0,Food out,0.95,False
+2026-05-22,UPI/DR/543327548748/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,23,0,Transport,0.96,False
+2026-05-22,UPI/DR/264613092065/KIRANAKART TECHNOLOGIES/SBIN/zepto@ybl/Payment,341,0,Groceries,0.85,False
+2026-05-23,UPI/DR/845869594608/Santosh Tea/PYTM/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-05-23,UPI/DR/836228712758/Santosh Tea/UTIB/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-05-23,UPI/DR/154650265448/MMOPL METRO/YESB/mumbaimetro@icici/Payment,53,0,Transport,0.96,False
+2026-05-23,UPI/DR/692012408383/ROPPEN TRANSPORTATION/HDFC/rapido@axisbank/Payment,162,0,Transport,0.49,True
+2026-05-24,UPI/DR/496236307555/Uber/PYTM/uber@axisbank/Payment,305,0,Transport,0.87,False
+2026-05-24,UPI/DR/250893510194/RAMESH AUTO/UTIB/7738099876@paytm/Payment,60,0,Transport,0.92,False
+2026-05-24,UPI/DR/979916708523/RELIANCE JIO/PYTM/jio@sbi/Payment,299,0,Bills & recharge,0.58,False
+2026-05-25,UPI/DR/190180535601/Santosh Tea/UTIB/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-05-25,UPI/DR/356002066538/UBER INDIA/PYTM/uber@axisbank/Payment,369,0,Transport,0.86,False
+2026-05-25,UPI/DR/802660714069/ANI TECHNOLOGIES/ICIC/olacabs@hdfcbank/Payment,135,0,Transport,0.91,False
+2026-05-26,UPI/DR/110362880493/SOMAIYA CANTEEN/PYTM/somaiyacanteen@sbi/Payment,118,0,Food out,0.95,False
+2026-05-27,UPI/DR/740037975875/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-05-27,UPI/DR/164718627798/SOMAIYA CANTEEN/PYTM/somaiyacanteen@sbi/Payment,62,0,Food out,0.95,False
+2026-05-28,UPI/DR/948050163147/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,43,0,Transport,0.96,False
+2026-05-28,UPI/DR/438878460337/KIRANAKART TECHNOLOGIES/HDFC/zepto@ybl/Payment,832,0,Groceries,0.85,False
+2026-05-29,UPI/DR/530588660016/SWIGGY/PYTM/swiggy@icici/Payment,595,0,Food delivery,0.91,False
+2026-05-30,UPI/DR/202717362206/Canteen Somaiya/PYTM/somaiyacanteen@sbi/Payment,114,0,Food out,0.95,False
+2026-05-30,UPI/DR/379473031295/DMART/HDFC/dmart@hdfcbank/Payment,796,0,Groceries,0.8,False
+2026-05-30,UPI/DR/125919371637/KIRANAKART TECHNOLOGIES/SBIN/zepto@ybl/Payment,521,0,Groceries,0.85,False
+2026-05-30,UPI/DR/734250956444/AMAZON PAY/PYTM/amazonpay@apl/Gas bill,851,0,Bills & recharge,0.7,False
+2026-05-31,UPI/DR/723772390308/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,151,0,Food out,0.95,False
+2026-05-31,UPI/DR/569890874060/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,48,0,Transport,0.96,False
+2026-06-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-770171031857,0,8000,Income,0.74,False
+2026-06-02,UPI/DR/661748997481/NETFLIX/ICIC/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-06-03,UPI/DR/602447238004/UBER INDIA/HDFC/uber@axisbank/Payment,206,0,Transport,0.86,False
+2026-06-03,UPI/DR/861457021946/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,43,0,Transport,0.96,False
+2026-06-03,UPI/DR/145381104183/BOOKMYSHOW/UTIB/bookmyshow@icici/Payment,291,0,Entertainment,0.74,False
+2026-06-04,UPI/DR/209265517033/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,94,0,Food out,0.95,False
+2026-06-04,UPI/DR/823166457549/RAMESH AUTO/ICIC/7738099876@paytm/Payment,72,0,Transport,0.92,False
+2026-06-05,UPI/DR/947203666661/Santosh Tea/SBIN/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-06-05,UPI/DR/448777629635/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,52,0,Transport,0.96,False
+2026-06-05,UPI/DR/804424994195/ROPPEN TRANSPORTATION/ICIC/rapido@axisbank/Payment,137,0,Transport,0.49,True
+2026-06-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-103916738152,6500,0,Rent,0.67,False
+2026-06-06,UPI/DR/163603147006/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,30,0,Food out,0.97,False
+2026-06-06,UPI/DR/593389656697/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,44,0,Food out,0.56,True
+2026-06-07,UPI/DR/781043177118/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-06-07,UPI/DR/457459158740/MMOPL METRO/HDFC/mumbaimetro@icici/Payment,24,0,Transport,0.96,False
+2026-06-07,UPI/DR/229424841017/Apollo Pharmacies Ltd/ICIC/apollo@axisbank/Payment,740,0,Health,0.36,False
+2026-06-08,UPI/DR/730686613175/Zomato Ltd/ICIC/zomato@hdfcbank/Payment,384,0,Food delivery,0.91,False
+2026-06-08,UPI/DR/998608517178/SOMAIYA CANTEEN/ICIC/somaiyacanteen@sbi/Payment,158,0,Food out,0.95,False
+2026-06-08,UPI/DR/427951197938/OLA/SBIN/olacabs@hdfcbank/Payment,140,0,Transport,0.92,False
+2026-06-08,UPI/DR/492638166025/RAMESH AUTO/HDFC/7738099876@paytm/Payment,94,0,Transport,0.92,False
+2026-06-08,UPI/DR/351609694398/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,40,0,Food out,0.56,True
+2026-06-09,UPI/DR/894573115913/Zomato Ltd/SBIN/zomato@hdfcbank/Payment,412,0,Food delivery,0.91,False
+2026-06-09,UPI/DR/544626826982/Santosh Tea/UTIB/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-06-09,UPI/DR/179232927042/Santosh Tea/SBIN/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-06-09,UPI/DR/897341416305/SOMAIYA CANTEEN/PYTM/somaiyacanteen@sbi/Payment,110,0,Food out,0.95,False
+2026-06-09,UPI/DR/651775000444/PAYTM/UTIB/paytm@paytm/DTH recharge,390,0,Bills & recharge,0.7,False
+2026-06-10,UPI/DR/224901177574/SWIGGY/HDFC/swiggy@icici/Payment,171,0,Food delivery,0.82,False
+2026-06-10,UPI/DR/436607041370/ZOMATO/UTIB/zomato@hdfcbank/Payment,402,0,Food delivery,0.91,False
+2026-06-10,UPI/DR/584308301691/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,45,0,Transport,0.96,False
+2026-06-12,UPI/DR/462921099141/SWIGGY/SBIN/swiggy@icici/Payment,528,0,Food delivery,0.91,False
+2026-06-12,UPI/DR/832691712966/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,43,0,Food out,0.97,False
+2026-06-13,UPI/DR/780824331291/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,79,0,Food out,0.95,False
+2026-06-13,UPI/DR/613799010455/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,49,0,Transport,0.96,False
+2026-06-14,UPI/DR/739007374857/Zomato Ltd/ICIC/zomato@hdfcbank/Payment,515,0,Food delivery,0.91,False
+2026-06-14,UPI/DR/330860396595/Uber/UTIB/uber@axisbank/Payment,117,0,Transport,0.93,False
+2026-06-14,UPI/DR/451763425418/MAHESH GUPTA/ICIC/9867012345@ybl/Payment,21,0,Food out,0.56,True
+2026-06-15,UPI/DR/353757968229/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,44,0,Food out,0.97,False
+2026-06-15,UPI/DR/198218354560/SURESH YADAV/YESB/7738099876@paytm/Payment,98,0,Transport,0.92,False
+2026-06-15,UPI/DR/203042885029/MAHESH GUPTA/HDFC/9867012345@ybl/Payment,55,0,Food out,0.39,True
+2026-06-16,UPI/DR/285839155394/Santosh Tea/HDFC/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-06-16,UPI/DR/790174351550/Santosh Tea/UTIB/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-06-16,UPI/DR/948157231389/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,97,0,Food out,0.95,False
+2026-06-16,UPI/DR/404876940039/ZEPTO/PYTM/zepto@ybl/Payment,446,0,Groceries,0.81,False
+2026-06-17,UPI/DR/246826168358/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,30,0,Food out,0.97,False
+2026-06-17,UPI/DR/564278375095/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,57,0,Transport,0.96,False
+2026-06-17,UPI/DR/977702965156/RAMESH AUTO/SBIN/7738099876@paytm/Payment,50,0,Transport,0.92,False
+2026-06-17,UPI/DR/219709618665/NEHA JOSHI/SBIN/9839447074@ybl/trip,104,0,Transfers to friends,0.63,False
+2026-06-18,UPI/DR/947840059038/Santosh Tea/SBIN/9819011223@ybl/Payment,19,0,Food out,0.97,False
+2026-06-18,UPI/DR/345532700746/OLA/UTIB/olacabs@hdfcbank/Payment,321,0,Transport,0.87,False
+2026-06-18,UPI/DR/516335501062/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,84,0,Transport,0.49,True
+2026-06-18,UPI/DR/171534121625/PAYTM/UTIB/paytm@paytm/Movie tickets,461,0,Entertainment,0.5,True
+2026-06-20,UPI/DR/311817796428/Santosh Tea/UTIB/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-06-20,UPI/DR/600524057552/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,158,0,Food out,0.95,False
+2026-06-20,UPI/DR/754535316639/Amazon Seller Services/UTIB/amazon@apl/Payment,1125,0,Shopping,0.88,False
+2026-06-21,UPI/DR/595534498019/Santosh Tea/HDFC/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-06-21,UPI/DR/230982537205/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-06-21,UPI/DR/450159100466/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,21,0,Food out,0.56,True
+2026-06-22,UPI/DR/960383283848/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-06-22,UPI/DR/881778188730/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,72,0,Food out,0.95,False
+2026-06-22,UPI/DR/768976119520/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,35,0,Transport,0.96,False
+2026-06-22,UPI/DR/996875963133/Mahesh Vada Pav/YESB/9867012345@ybl/Payment,23,0,Food out,0.56,True
+2026-06-23,UPI/DR/567270027587/Swiggy Instamart/UTIB/swiggy@icici/Payment,542,0,Food delivery,0.88,False
+2026-06-23,UPI/DR/677510691822/SURESH YADAV/PYTM/7738099876@paytm/Payment,113,0,Transport,0.92,False
+2026-06-23,UPI/DR/573644273288/YASH PAWAR/SBIN/9657788628@ybl/Payment,718,0,Transfers to friends,0.24,True
+2026-06-24,UPI/DR/393100176905/RAMESH AUTO/UTIB/7738099876@paytm/Payment,50,0,Transport,0.92,False
+2026-06-24,UPI/DR/573914907124/ZEPTO/HDFC/zepto@ybl/Payment,403,0,Groceries,0.81,False
+2026-06-25,UPI/DR/710854972649/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,26,0,Food out,0.97,False
+2026-06-25,UPI/DR/750948468958/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,47,0,Transport,0.96,False
+2026-06-25,UPI/DR/276990988486/ZEPTO/UTIB/zepto@ybl/Payment,525,0,Groceries,0.81,False
+2026-06-25,UPI/DR/630481714575/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,15,0,Food out,0.56,True
+2026-06-26,UPI/DR/161641469461/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,21,0,Food out,0.97,False
+2026-06-26,UPI/DR/814706324539/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,21,0,Food out,0.97,False
+2026-06-26,UPI/DR/656608645689/Uber/PYTM/uber@axisbank/Payment,177,0,Transport,0.93,False
+2026-06-26,UPI/DR/631787887603/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,33,0,Transport,0.96,False
+2026-06-27,UPI/DR/494449492037/Swiggy Instamart/SBIN/swiggy@icici/Payment,619,0,Food delivery,0.88,False
+2026-06-27,UPI/DR/824712160578/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,121,0,Food out,0.95,False
+2026-06-27,UPI/DR/688391098004/UBER INDIA/HDFC/uber@axisbank/Payment,291,0,Transport,0.86,False
+2026-06-27,UPI/DR/653739029963/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,44,0,Transport,0.96,False
+2026-06-27,UPI/DR/312887649982/DMART/HDFC/dmart@hdfcbank/Payment,388,0,Groceries,0.8,False
+2026-06-28,UPI/DR/878048323212/Zomato Ltd/SBIN/zomato@hdfcbank/Payment,194,0,Food delivery,0.84,False
+2026-06-28,UPI/DR/184060014566/Santosh Tea/YESB/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-06-29,UPI/DR/874566679921/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,148,0,Food out,0.95,False
+2026-06-29,UPI/DR/428356722846/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,29,0,Transport,0.96,False
+2026-06-29,UPI/DR/438063115426/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,172,0,Transport,0.49,True
+2026-06-30,UPI/DR/702058784847/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,110,0,Food out,0.95,False
+2026-07-01,UPI/DR/161884073975/MMOPL METRO/YESB/mumbaimetro@icici/Payment,56,0,Transport,0.96,False
+2026-07-01,UPI/DR/537802273811/PAYTM/SBIN/paytm@paytm/Mobile recharge,537,0,Bills & recharge,0.66,False
+2026-07-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-369701058690,0,8000,Income,0.74,False
+2026-07-02,UPI/DR/100014938725/MAHESH GUPTA/YESB/9867012345@ybl/Payment,17,0,Food out,0.56,True
+2026-07-03,UPI/DR/165239914136/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-07-03,UPI/DR/466579262721/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,91,0,Food out,0.95,False
+2026-07-03,UPI/DR/357067075000/SURESH YADAV/HDFC/7738099876@paytm/Payment,99,0,Transport,0.92,False
+2026-07-03,UPI/DR/241431390009/SNEHA IYER/YESB/7872314303@ybl/trip,108,0,Transfers to friends,0.63,False
+2026-07-04,UPI/DR/476761425198/Santosh Tea/ICIC/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-07-04,UPI/DR/323687771792/SOMAIYA CANTEEN/UTIB/somaiyacanteen@sbi/Payment,110,0,Food out,0.95,False
+2026-07-04,UPI/DR/743592623491/BLINK COMMERCE/PYTM/blinkit@hdfcbank/Payment,480,0,Food delivery,0.36,True
+2026-07-05,UPI/DR/714283126276/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,138,0,Food out,0.95,False
+2026-07-05,UPI/DR/183101778354/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,175,0,Transport,0.49,True
+2026-07-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-137322200513,6500,0,Rent,0.67,False
+2026-07-06,UPI/DR/402305182903/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-07-06,UPI/DR/315533311759/Uber/HDFC/uber@axisbank/Payment,232,0,Transport,0.87,False
+2026-07-06,UPI/DR/332874108950/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,26,0,Transport,0.96,False
+2026-07-07,UPI/DR/570809282625/ZOMATO/SBIN/zomato@hdfcbank/Payment,652,0,Food delivery,0.91,False
+2026-07-07,UPI/DR/215123428494/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-07-07,UPI/DR/643627926477/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,91,0,Food out,0.95,False
+2026-07-07,UPI/DR/424418488021/Mahesh Vada Pav/UTIB/9867012345@ybl/Payment,48,0,Food out,0.56,True
+2026-07-08,UPI/DR/754090795549/Santosh Tea/PYTM/9819011223@ybl/Payment,23,0,Food out,0.97,False
+2026-07-08,UPI/DR/940459861367/UBER INDIA/YESB/uber@axisbank/Payment,174,0,Transport,0.91,False
+2026-07-08,UPI/DR/609865628544/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,48,0,Transport,0.96,False
+2026-07-08,UPI/DR/310149355073/APOLLO PHARMACY/ICIC/apollo@axisbank/Payment,663,0,Health,0.42,False
+2026-07-08,UPI/DR/629202083549/BLINKIT/ICIC/blinkit@hdfcbank/Payment,148,0,Transport,0.49,True
+2026-07-08,UPI/DR/957916971670/YASH PAWAR/ICIC/7754301407@ybl/dinner,1272,0,Transfers to friends,0.54,True
+2026-07-09,UPI/DR/140292153345/SOMAIYA CANTEEN/UTIB/somaiyacanteen@sbi/Payment,105,0,Food out,0.95,False
+2026-07-09,UPI/DR/535502336544/UBER INDIA/ICIC/uber@axisbank/Payment,217,0,Transport,0.86,False
+2026-07-09,UPI/DR/531410981965/ZEPTO/HDFC/zepto@ybl/Payment,517,0,Groceries,0.81,False
+2026-07-09,UPI/DR/605302959176/BLINKIT/YESB/blinkit@hdfcbank/Payment,368,0,Food delivery,0.36,True
+2026-07-10,UPI/DR/352971321422/Santosh Tea/HDFC/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-07-10,UPI/DR/308948013250/Uber/PYTM/uber@axisbank/Payment,409,0,Transport,0.87,False
+2026-07-11,UPI/DR/448346273525/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-07-11,UPI/DR/425480925838/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,20,0,Food out,0.97,False
+2026-07-11,UPI/DR/760217658120/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,46,0,Transport,0.96,False
+2026-07-11,UPI/DR/776324679389/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,151,0,Transport,0.49,True
+2026-07-12,UPI/DR/176966595071/ZOMATO/HDFC/zomato@hdfcbank/Payment,376,0,Food delivery,0.91,False
+2026-07-12,UPI/DR/997350502315/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-07-12,UPI/DR/940668183674/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-07-12,UPI/DR/972428504680/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,59,0,Food out,0.95,False
+2026-07-12,UPI/DR/651454450380/MMOPL METRO/HDFC/mumbaimetro@icici/Payment,47,0,Transport,0.96,False
+2026-07-12,UPI/DR/971258685243/BLINKIT/YESB/blinkit@hdfcbank/Payment,406,0,Food delivery,0.36,True
+2026-07-13,UPI/DR/218206322898/Swiggy Instamart/UTIB/swiggy@icici/Payment,237,0,Food delivery,0.88,False
+2026-07-13,UPI/DR/154359328310/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,19,0,Food out,0.97,False
+2026-07-13,UPI/DR/501152679627/BLINK COMMERCE/PYTM/blinkit@hdfcbank/Payment,676,0,Food delivery,0.36,True
+2026-07-13,UPI/DR/379405744055/AMAZON PAY/UTIB/amazonpay@apl/Order,1310,0,Shopping,0.62,False
+2026-07-14,UPI/DR/672215142836/UBER INDIA/SBIN/uber@axisbank/Payment,382,0,Transport,0.86,False
+2026-07-14,UPI/DR/513889873306/AMAZON/YESB/amazon@apl/Payment,2762,0,Shopping,0.83,False
+2026-07-14,UPI/DR/418346350288/RAPIDO/ICIC/rapido@axisbank/Payment,72,0,Transport,0.49,True
+2026-07-14,UPI/DR/864174380499/MAHESH GUPTA/UTIB/9867012345@ybl/Payment,25,0,Food out,0.56,True
+2026-07-15,UPI/DR/779178786561/SWIGGY/SBIN/swiggy@icici/Payment,148,0,Food delivery,0.82,False
+2026-07-15,UPI/DR/988149837163/UBER INDIA/HDFC/uber@axisbank/Payment,340,0,Transport,0.86,False
+2026-07-15,UPI/DR/953514294107/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,49,0,Transport,0.96,False
+2026-07-16,UPI/DR/456083460010/Santosh Tea/SBIN/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-07-16,UPI/DR/794749612929/Santosh Tea/ICIC/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-07-16,UPI/DR/879438133295/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,32,0,Transport,0.96,False
+2026-07-17,UPI/DR/589508735030/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,55,0,Food out,0.95,False
+2026-07-17,UPI/DR/257461775398/RAMESH AUTO/HDFC/7738099876@paytm/Payment,73,0,Transport,0.92,False
+2026-07-18,UPI/DR/111160017120/Santosh Tea/YESB/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-07-18,UPI/DR/396980951220/Santosh Tea/PYTM/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-07-18,UPI/DR/726314961022/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,39,0,Transport,0.96,False
+2026-07-19,UPI/DR/345542002057/Santosh Tea/UTIB/9819011223@ybl/Payment,30,0,Food out,0.97,False
+2026-07-19,UPI/DR/307901634770/ROPPEN TRANSPORTATION/HDFC/rapido@axisbank/Payment,178,0,Transport,0.49,True
+2026-07-20,UPI/DR/447010860022/Zomato Ltd/SBIN/zomato@hdfcbank/Payment,563,0,Food delivery,0.91,False
+2026-07-20,UPI/DR/559912481335/Santosh Tea/PYTM/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-07-20,UPI/DR/766499324788/UBER INDIA/ICIC/uber@axisbank/Payment,367,0,Transport,0.86,False
+2026-07-20,UPI/DR/742516867725/MYNTRA/UTIB/myntra@icici/Payment,955,0,Shopping,0.52,False
+2026-07-20,UPI/DR/420809892679/RAPIDO/PYTM/rapido@axisbank/Payment,155,0,Transport,0.49,True
+2026-07-21,UPI/DR/333100006877/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,25,0,Transport,0.96,False
+2026-07-21,UPI/DR/773673726802/APOLLO PHARMACY/SBIN/apollo@axisbank/Payment,510,0,Health,0.42,False
+2026-07-22,UPI/DR/263350802376/Santosh Tea/PYTM/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-07-22,UPI/DR/358330807500/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,49,0,Food out,0.97,False
+2026-07-23,UPI/DR/952007145626/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,39,0,Transport,0.96,False
+2026-07-23,UPI/DR/870692506184/RAMESH AUTO/ICIC/7738099876@paytm/Payment,64,0,Transport,0.92,False
+2026-07-24,UPI/DR/178708216736/Uber/ICIC/uber@axisbank/Payment,135,0,Transport,0.93,False
+2026-07-24,UPI/DR/559271198746/MMOPL METRO/YESB/mumbaimetro@icici/Payment,21,0,Transport,0.96,False
+2026-07-24,UPI/DR/276619049455/NETFLIX/PYTM/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-07-25,UPI/DR/778528764467/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,58,0,Transport,0.96,False
+2026-07-25,UPI/DR/944367902309/SURESH YADAV/PYTM/7738099876@paytm/Payment,84,0,Transport,0.92,False
+2026-07-25,UPI/DR/581193375116/SPOTIFY INDIA/PYTM/spotify@icici/Payment,119,0,Transport,0.55,True
+2026-07-25,UPI/DR/707832138606/AMAZON PAY/HDFC/amazonpay@apl/Order,479,0,Shopping,0.47,True
+2026-07-27,UPI/DR/651867609306/BUNDL TECHNOLOGIES/UTIB/swiggy@icici/Payment,632,0,Food delivery,0.89,False
+2026-07-27,UPI/DR/879448597734/OLA/YESB/olacabs@hdfcbank/Payment,143,0,Transport,0.92,False
+2026-07-27,UPI/DR/560384766043/KIRANAKART TECHNOLOGIES/YESB/zepto@ybl/Payment,299,0,Groceries,0.85,False
+2026-07-28,UPI/DR/912139768074/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,23,0,Transport,0.96,False
+2026-07-29,UPI/DR/714256229367/Santosh Tea/SBIN/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-07-29,UPI/DR/112330557618/RAMESH AUTO/HDFC/7738099876@paytm/Payment,91,0,Transport,0.92,False
+2026-07-29,UPI/DR/244401992666/Jio Prepaid/HDFC/jio@sbi/Payment,299,0,Bills & recharge,0.45,False
+2026-07-30,UPI/DR/984750318790/Santosh Tea/ICIC/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-07-30,UPI/DR/755012376934/Santosh Tea/PYTM/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-07-30,UPI/DR/259781692559/Mahesh Vada Pav/HDFC/9867012345@ybl/Payment,51,0,Food out,0.39,True
+2026-07-31,UPI/DR/829590628174/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,18,0,Food out,0.56,True
+2026-07-31,UPI/DR/585486042830/AMAZON PAY/UTIB/amazonpay@apl/Electricity bill,785,0,Bills & recharge,0.61,False
+2026-08-01,UPI/DR/739758301314/zomato online/ICIC/zomato@hdfcbank/Payment,505,0,Food delivery,0.87,False
+2026-08-01,UPI/DR/937821774657/Uber/HDFC/uber@axisbank/Payment,100,0,Transport,0.93,False
+2026-08-01,UPI/DR/240350350564/Amazon Seller Services/UTIB/amazon@apl/Payment,1933,0,Shopping,0.88,False
+2026-08-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-660135743933,0,8000,Income,0.74,False
+2026-08-02,UPI/DR/620342274651/zomato online/YESB/zomato@hdfcbank/Payment,202,0,Food delivery,0.87,False
+2026-08-02,UPI/DR/420556083456/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-08-03,UPI/DR/941051327400/Zomato Ltd/PYTM/zomato@hdfcbank/Payment,663,0,Food delivery,0.91,False
+2026-08-03,UPI/DR/768198522094/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,22,0,Food out,0.97,False
+2026-08-03,UPI/DR/577976921430/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,58,0,Transport,0.96,False
+2026-08-03,UPI/DR/789539607646/RAMESH AUTO/PYTM/7738099876@paytm/Payment,76,0,Transport,0.92,False
+2026-08-04,UPI/DR/800242163234/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,29,0,Transport,0.96,False
+2026-08-04,UPI/DR/459921170443/Mahesh Vada Pav/PYTM/9867012345@ybl/Payment,32,0,Food out,0.56,True
+2026-08-05,UPI/DR/287691771747/Santosh Tea/HDFC/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-08-05,UPI/DR/482714352003/Santosh Tea/HDFC/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-08-05,UPI/DR/153621317290/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,27,0,Transport,0.96,False
+2026-08-05,UPI/DR/487564535991/KIRANAKART TECHNOLOGIES/YESB/zepto@ybl/Payment,664,0,Groceries,0.85,False
+2026-08-05,UPI/DR/251673175569/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,69,0,Transport,0.49,True
+2026-08-05,UPI/DR/551941228785/MAHESH GUPTA/ICIC/9867012345@ybl/Payment,15,0,Food out,0.56,True
+2026-08-05,UPI/DR/147432472474/YASH PAWAR/HDFC/7072047071@ybl/Payment,1095,0,Transfers to friends,0.43,True
+2026-08-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-199991549453,6500,0,Rent,0.67,False
+2026-08-06,UPI/DR/170272147865/Santosh Tea/HDFC/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-08-06,UPI/DR/443027763709/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,35,0,Transport,0.96,False
+2026-08-06,UPI/DR/892954491094/BLINKIT/UTIB/blinkit@hdfcbank/Payment,238,0,Food delivery,0.36,True
+2026-08-07,UPI/DR/598968208482/Canteen Somaiya/ICIC/somaiyacanteen@sbi/Payment,65,0,Food out,0.95,False
+2026-08-07,UPI/DR/216725768873/RAMESH AUTO/UTIB/7738099876@paytm/Payment,67,0,Transport,0.92,False
+2026-08-07,UPI/DR/907123035496/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,60,0,Transport,0.49,True
+2026-08-08,UPI/DR/686584147357/Swiggy Instamart/HDFC/swiggy@icici/Payment,602,0,Food delivery,0.88,False
+2026-08-08,UPI/DR/235950833047/UBER INDIA/YESB/uber@axisbank/Payment,117,0,Transport,0.91,False
+2026-08-08,UPI/DR/266570882409/MMOPL METRO/HDFC/mumbaimetro@icici/Payment,52,0,Transport,0.96,False
+2026-08-08,UPI/DR/708759058458/KIRANAKART TECHNOLOGIES/HDFC/zepto@ybl/Payment,363,0,Groceries,0.85,False
+2026-08-09,UPI/DR/425078908229/SWIGGY/UTIB/swiggy@icici/Payment,449,0,Food delivery,0.91,False
+2026-08-09,UPI/DR/910952695076/ZOMATO/HDFC/zomato@hdfcbank/Payment,343,0,Food delivery,0.91,False
+2026-08-09,UPI/DR/610705813271/Canteen Somaiya/ICIC/somaiyacanteen@sbi/Payment,71,0,Food out,0.95,False
+2026-08-09,UPI/DR/537969862356/AMAZON/HDFC/amazon@apl/Payment,1930,0,Shopping,0.83,False
+2026-08-09,UPI/DR/725325157633/ROPPEN TRANSPORTATION/UTIB/rapido@axisbank/Payment,195,0,Transport,0.49,True
+2026-08-10,UPI/DR/485294991603/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-08-10,UPI/DR/257611178801/UBER INDIA/SBIN/uber@axisbank/Payment,367,0,Transport,0.86,False
+2026-08-10,UPI/DR/748313709771/Amazon Pay India/PYTM/amazonpay@apl/Electricity bill,1787,0,Bills & recharge,0.53,True
+2026-08-11,UPI/DR/643781420801/SWIGGY/PYTM/swiggy@icici/Payment,211,0,Food delivery,0.91,False
+2026-08-11,UPI/DR/918383146310/Santosh Tea/ICIC/9819011223@ybl/Payment,21,0,Food out,0.97,False
+2026-08-11,UPI/DR/600681651951/SURESH YADAV/ICIC/7738099876@paytm/Payment,113,0,Transport,0.92,False
+2026-08-12,UPI/DR/963647695408/Amazon Pay India/ICIC/amazonpay@apl/Order,1228,0,Shopping,0.58,True
+2026-08-13,UPI/DR/561542796537/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,44,0,Transport,0.96,False
+2026-08-14,UPI/DR/899492534053/SWIGGY/SBIN/swiggy@icici/Payment,504,0,Food delivery,0.91,False
+2026-08-14,UPI/DR/771732937842/Santosh Tea/ICIC/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-08-14,UPI/DR/816706635999/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,40,0,Transport,0.96,False
+2026-08-15,UPI/DR/839782547466/Santosh Tea/UTIB/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-08-15,UPI/DR/431743280894/KIRANAKART TECHNOLOGIES/HDFC/zepto@ybl/Payment,675,0,Groceries,0.85,False
+2026-08-15,UPI/DR/813969124722/ISHA MENON/HDFC/7209107102@ybl/Payment,1353,0,Transfers to friends,0.43,True
+2026-08-16,UPI/DR/809344456305/Swiggy Instamart/YESB/swiggy@icici/Payment,341,0,Food delivery,0.88,False
+2026-08-16,UPI/DR/908878614644/ZOMATO/YESB/zomato@hdfcbank/Payment,543,0,Food delivery,0.91,False
+2026-08-16,UPI/DR/934041376428/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,155,0,Food out,0.95,False
+2026-08-16,UPI/DR/896137258092/ANI TECHNOLOGIES/YESB/olacabs@hdfcbank/Payment,146,0,Transport,0.91,False
+2026-08-16,UPI/DR/266582973654/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,60,0,Transport,0.96,False
+2026-08-16,UPI/DR/691886768190/AVENUE SUPERMARTS/SBIN/dmart@hdfcbank/Payment,2102,0,Groceries,0.81,False
+2026-08-16,UPI/DR/771088474627/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,60,0,Food out,0.39,True
+2026-08-17,UPI/DR/579454521159/Santosh Tea/ICIC/9819011223@ybl/Payment,37,0,Food out,0.97,False
+2026-08-17,UPI/DR/386275617006/KIRANAKART TECHNOLOGIES/YESB/zepto@ybl/Payment,274,0,Groceries,0.85,False
+2026-08-17,UPI/DR/739942086956/PRIYA MEHTA/UTIB/8208408473@ybl/Payment,1196,0,Transfers to friends,0.68,False
+2026-08-18,UPI/DR/341788747717/Swiggy Instamart/YESB/swiggy@icici/Payment,278,0,Food delivery,0.88,False
+2026-08-18,UPI/DR/361130956773/AMAZON/UTIB/amazon@apl/Payment,419,0,Shopping,0.61,False
+2026-08-19,UPI/DR/861522006413/Swiggy Instamart/UTIB/swiggy@icici/Payment,480,0,Food delivery,0.88,False
+2026-08-19,UPI/DR/176075348221/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-08-19,UPI/DR/349155010134/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-08-19,UPI/DR/455978997802/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,20,0,Transport,0.96,False
+2026-08-19,UPI/DR/856698508292/KIRANAKART TECHNOLOGIES/ICIC/zepto@ybl/Payment,299,0,Groceries,0.85,False
+2026-08-19,UPI/DR/804367735720/Amazon Seller Services/PYTM/amazon@apl/Payment,2470,0,Shopping,0.88,False
+2026-08-20,UPI/DR/195279883603/Santosh Tea/HDFC/9819011223@ybl/Payment,19,0,Food out,0.97,False
+2026-08-20,UPI/DR/538447198727/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,19,0,Food out,0.97,False
+2026-08-20,UPI/DR/197896754686/Uber/YESB/uber@axisbank/Payment,115,0,Transport,0.93,False
+2026-08-20,UPI/DR/297455755886/ANI TECHNOLOGIES/YESB/olacabs@hdfcbank/Payment,141,0,Transport,0.91,False
+2026-08-20,UPI/DR/668241996724/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,26,0,Transport,0.96,False
+2026-08-20,UPI/DR/238623452302/RAMESH AUTO/HDFC/7738099876@paytm/Payment,63,0,Transport,0.92,False
+2026-08-21,UPI/DR/601863870415/Santosh Tea/HDFC/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-08-21,UPI/DR/188672597052/Santosh Tea/HDFC/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-08-21,UPI/DR/371975105419/AMAZON/UTIB/amazon@apl/Payment,2582,0,Shopping,0.83,False
+2026-08-22,UPI/DR/398449525571/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,36,0,Transport,0.96,False
+2026-08-23,UPI/DR/328258089399/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,159,0,Food out,0.95,False
+2026-08-23,UPI/DR/730661285655/DMART/PYTM/dmart@hdfcbank/Payment,781,0,Groceries,0.8,False
+2026-08-24,UPI/DR/981724111303/ZOMATO/SBIN/zomato@hdfcbank/Payment,695,0,Food delivery,0.91,False
+2026-08-24,UPI/DR/352461902090/Santosh Tea/YESB/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-08-24,UPI/DR/817545615673/Santosh Tea/HDFC/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-08-24,UPI/DR/921658570000/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,98,0,Food out,0.95,False
+2026-08-24,UPI/DR/112306919278/Uber/ICIC/uber@axisbank/Payment,345,0,Transport,0.87,False
+2026-08-24,UPI/DR/853707069103/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,54,0,Transport,0.96,False
+2026-08-25,UPI/DR/486295870322/Santosh Tea/ICIC/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-08-25,UPI/DR/194282031886/Amazon Pay India/YESB/amazonpay@apl/Payment,1475,0,Shopping,0.57,True
+2026-08-26,UPI/DR/516851417449/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,16,0,Food out,0.97,False
+2026-08-26,UPI/DR/511069106645/UBER INDIA/UTIB/uber@axisbank/Payment,289,0,Transport,0.86,False
+2026-08-26,UPI/DR/102459685922/PAYTM/PYTM/paytm@paytm/Mobile recharge,620,0,Bills & recharge,0.66,False
+2026-08-27,UPI/DR/639213374928/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,126,0,Food out,0.95,False
+2026-08-27,UPI/DR/803176091687/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,55,0,Transport,0.96,False
+2026-08-27,UPI/DR/143432667632/NETFLIX/UTIB/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-08-27,UPI/DR/660480228951/YASH PAWAR/SBIN/7041735527@ybl/trip,75,0,Transfers to friends,0.39,True
+2026-08-28,UPI/DR/179694839428/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,45,0,Transport,0.96,False
+2026-08-28,UPI/DR/265849629890/AMAZON/ICIC/amazon@apl/Payment,2870,0,Shopping,0.83,False
+2026-08-28,UPI/DR/596110011354/RAPIDO/HDFC/rapido@axisbank/Payment,147,0,Transport,0.49,True
+2026-08-28,UPI/DR/908249262506/RAHUL SHAH/SBIN/9245817873@ybl/dinner,556,0,Transfers to friends,0.74,False
+2026-08-29,UPI/DR/785681726529/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,15,0,Food out,0.97,False
+2026-08-29,UPI/DR/798163884924/Canteen Somaiya/PYTM/somaiyacanteen@sbi/Payment,93,0,Food out,0.95,False
+2026-08-29,UPI/DR/944832682655/Amazon Pay India/PYTM/amazonpay@apl/Order,647,0,Shopping,0.45,True
+2026-08-30,UPI/DR/855912874230/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,117,0,Food out,0.95,False
+2026-08-30,UPI/DR/660786893626/MMOPL METRO/YESB/mumbaimetro@icici/Payment,38,0,Transport,0.96,False
+2026-08-30,UPI/DR/582169506698/MYNTRA/YESB/myntra@icici/Payment,848,0,Shopping,0.52,False
+2026-08-30,UPI/DR/815938804201/PRIYA MEHTA/YESB/7610757010@ybl/notes,1150,0,Transfers to friends,0.8,False
+2026-08-31,UPI/DR/468531244027/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,51,0,Transport,0.96,False
+2026-08-31,UPI/DR/418289794003/PAYTM/HDFC/paytm@paytm/DTH recharge,586,0,Bills & recharge,0.7,False
+2026-09-01,UPI/DR/318228152986/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,33,0,Food out,0.97,False
+2026-09-01,UPI/DR/215555550032/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,111,0,Food out,0.95,False
+2026-09-01,UPI/DR/357684493624/SURESH YADAV/UTIB/7738099876@paytm/Payment,98,0,Transport,0.92,False
+2026-09-01,UPI/DR/121831775943/DMART/ICIC/dmart@hdfcbank/Payment,1526,0,Groceries,0.77,False
+2026-09-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-319111952722,0,8000,Income,0.74,False
+2026-09-02,UPI/DR/325827923323/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,57,0,Transport,0.96,False
+2026-09-03,UPI/DR/886425246511/zomato online/UTIB/zomato@hdfcbank/Payment,415,0,Food delivery,0.87,False
+2026-09-03,UPI/DR/747279016734/Apollo Pharmacies Ltd/UTIB/apollo@axisbank/Payment,351,0,Health,0.36,False
+2026-09-03,UPI/DR/866885199686/Mahesh Vada Pav/UTIB/9867012345@ybl/Payment,57,0,Food out,0.39,True
+2026-09-03,UPI/DR/490096121589/Amazon Pay India/SBIN/amazonpay@apl/Order,1276,0,Shopping,0.58,True
+2026-09-04,UPI/DR/298015535989/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,37,0,Food out,0.97,False
+2026-09-04,UPI/DR/127340853519/Santosh Tea/PYTM/9819011223@ybl/Payment,37,0,Food out,0.97,False
+2026-09-04,UPI/DR/915869313459/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,54,0,Transport,0.96,False
+2026-09-04,UPI/DR/638854736180/BLINKIT/HDFC/blinkit@hdfcbank/Payment,482,0,Food delivery,0.36,True
+2026-09-05,UPI/DR/850546014959/Santosh Tea/YESB/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-09-05,UPI/DR/295957875262/Santosh Tea/SBIN/9819011223@ybl/Payment,17,0,Food out,0.97,False
+2026-09-05,UPI/DR/727161573694/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,49,0,Transport,0.96,False
+2026-09-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-134738360618,6500,0,Rent,0.67,False
+2026-09-07,UPI/DR/411996318763/Santosh Tea/ICIC/9819011223@ybl/Payment,28,0,Food out,0.97,False
+2026-09-07,UPI/DR/552446146301/Santosh Tea/PYTM/9819011223@ybl/Payment,28,0,Food out,0.97,False
+2026-09-07,UPI/DR/343485067152/UBER INDIA/YESB/uber@axisbank/Payment,122,0,Transport,0.91,False
+2026-09-07,UPI/DR/337613162471/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,49,0,Transport,0.96,False
+2026-09-08,UPI/DR/890345123325/Mahesh Vada Pav/SBIN/9867012345@ybl/Payment,21,0,Food out,0.56,True
+2026-09-09,UPI/DR/856199355637/zomato online/ICIC/zomato@hdfcbank/Payment,565,0,Food delivery,0.87,False
+2026-09-09,UPI/DR/591124031794/Santosh Tea/YESB/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-09-09,UPI/DR/425197917110/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,44,0,Transport,0.96,False
+2026-09-09,UPI/DR/724093679785/ZEPTO/PYTM/zepto@ybl/Payment,763,0,Groceries,0.81,False
+2026-09-09,UPI/DR/348522756546/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,76,0,Transport,0.49,True
+2026-09-10,UPI/DR/433888332860/Swiggy Instamart/UTIB/swiggy@icici/Payment,494,0,Food delivery,0.88,False
+2026-09-10,UPI/DR/856089314836/zomato online/PYTM/zomato@hdfcbank/Payment,645,0,Food delivery,0.87,False
+2026-09-10,UPI/DR/157850337941/NETFLIX/UTIB/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-09-10,UPI/DR/777805418964/APOLLO PHARMACY/HDFC/apollo@axisbank/Payment,315,0,Health,0.42,False
+2026-09-10,UPI/DR/190328617600/BLINKIT/YESB/blinkit@hdfcbank/Payment,520,0,Food delivery,0.36,True
+2026-09-10,UPI/DR/923277425228/MAHESH GUPTA/ICIC/9867012345@ybl/Payment,33,0,Food out,0.56,True
+2026-09-10,UPI/DR/164846971396/YASH PAWAR/SBIN/9827545350@ybl/notes,1383,0,Transfers to friends,0.69,False
+2026-09-11,UPI/DR/455550093512/UBER INDIA/YESB/uber@axisbank/Payment,93,0,Transport,0.91,False
+2026-09-11,UPI/DR/351996660867/Mumbai Metro One/SBIN/mumbaimetro@icici/Payment,60,0,Transport,0.96,False
+2026-09-11,UPI/DR/504207651141/RAMESH AUTO/SBIN/7738099876@paytm/Payment,45,0,Transport,0.92,False
+2026-09-11,UPI/DR/651542244179/Mahesh Vada Pav/HDFC/9867012345@ybl/Payment,19,0,Food out,0.56,True
+2026-09-12,UPI/DR/830250320967/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,42,0,Food out,0.97,False
+2026-09-13,UPI/DR/672211700710/AVENUE SUPERMARTS/YESB/dmart@hdfcbank/Payment,1170,0,Groceries,0.81,False
+2026-09-14,UPI/DR/527396579745/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,35,0,Food out,0.97,False
+2026-09-14,UPI/DR/974059634651/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,155,0,Food out,0.95,False
+2026-09-14,UPI/DR/770023879248/AMIT PATIL/UTIB/8180241714@ybl/notes,1449,0,Transfers to friends,0.85,False
+2026-09-15,UPI/DR/818706328430/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,37,0,Food out,0.97,False
+2026-09-15,UPI/DR/769803454647/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,78,0,Food out,0.95,False
+2026-09-15,UPI/DR/902806577779/Uber/HDFC/uber@axisbank/Payment,145,0,Transport,0.93,False
+2026-09-16,UPI/DR/364542684918/BLINKIT/HDFC/blinkit@hdfcbank/Payment,625,0,Food delivery,0.36,True
+2026-09-18,UPI/DR/370552842606/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-09-18,UPI/DR/466875806417/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,34,0,Transport,0.96,False
+2026-09-18,UPI/DR/503227969016/SURESH YADAV/SBIN/7738099876@paytm/Payment,114,0,Transport,0.92,False
+2026-09-19,UPI/DR/443804146696/Santosh Tea/HDFC/9819011223@ybl/Payment,32,0,Food out,0.97,False
+2026-09-20,UPI/DR/178548319270/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,28,0,Transport,0.96,False
+2026-09-20,UPI/DR/760511405363/RAPIDO/YESB/rapido@axisbank/Payment,112,0,Transport,0.49,True
+2026-09-20,UPI/DR/404326202165/YASH PAWAR/YESB/9665170393@ybl/notes,765,0,Transfers to friends,0.61,False
+2026-09-21,UPI/DR/200895395194/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-09-21,UPI/DR/644990746208/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,30,0,Transport,0.96,False
+2026-09-21,UPI/DR/405367738854/SURESH YADAV/UTIB/7738099876@paytm/Payment,78,0,Transport,0.92,False
+2026-09-22,UPI/DR/259116539205/Mumbai Metro One/ICIC/mumbaimetro@icici/Payment,51,0,Transport,0.96,False
+2026-09-22,UPI/DR/166532216118/PAYTM/ICIC/paytm@paytm/Mobile recharge,467,0,Bills & recharge,0.66,False
+2026-09-23,UPI/DR/620868199222/RAMESH AUTO/SBIN/7738099876@paytm/Payment,120,0,Transport,0.92,False
+2026-09-24,UPI/DR/728246303504/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,44,0,Transport,0.96,False
+2026-09-24,UPI/DR/133325837595/ROHAN DESAI/SBIN/7899767979@ybl/trip,1411,0,Transfers to friends,0.74,False
+2026-09-25,UPI/DR/684505782827/Swiggy Instamart/PYTM/swiggy@icici/Payment,352,0,Food delivery,0.88,False
+2026-09-25,UPI/DR/923619923688/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,26,0,Food out,0.97,False
+2026-09-25,UPI/DR/508870352591/Santosh Tea/HDFC/9819011223@ybl/Payment,26,0,Food out,0.97,False
+2026-09-25,UPI/DR/940006848613/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,45,0,Transport,0.96,False
+2026-09-25,UPI/DR/774757430050/AVENUE SUPERMARTS/ICIC/dmart@hdfcbank/Payment,2086,0,Groceries,0.81,False
+2026-09-25,UPI/DR/466142760521/SPOTIFY INDIA/YESB/spotify@icici/Payment,119,0,Transport,0.55,True
+2026-09-26,UPI/DR/699014993125/ZOMATO/HDFC/zomato@hdfcbank/Payment,569,0,Food delivery,0.91,False
+2026-09-26,UPI/DR/917992837731/UBER INDIA/UTIB/uber@axisbank/Payment,242,0,Transport,0.86,False
+2026-09-26,UPI/DR/266469015321/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,30,0,Transport,0.96,False
+2026-09-26,UPI/DR/203123913975/SPOTIFY INDIA/HDFC/spotify@icici/Payment,119,0,Transport,0.55,True
+2026-09-26,UPI/DR/202288094861/AMAZON PAY/YESB/amazonpay@apl/Order,768,0,Shopping,0.47,True
+2026-09-27,UPI/DR/957683643734/Uber/HDFC/uber@axisbank/Payment,98,0,Transport,0.93,False
+2026-09-27,UPI/DR/223678397441/RAMESH AUTO/HDFC/7738099876@paytm/Payment,102,0,Transport,0.92,False
+2026-09-27,UPI/DR/263130880281/ROPPEN TRANSPORTATION/UTIB/rapido@axisbank/Payment,198,0,Transport,0.49,True
+2026-09-28,UPI/DR/526908762410/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,114,0,Food out,0.95,False
+2026-09-28,UPI/DR/284715514800/NETFLIX/ICIC/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-09-28,UPI/DR/583675290607/SPOTIFY INDIA/SBIN/spotify@icici/Payment,119,0,Transport,0.55,True
+2026-09-29,UPI/DR/542122439306/Swiggy Instamart/YESB/swiggy@icici/Payment,564,0,Food delivery,0.88,False
+2026-09-29,UPI/DR/930093122170/ZEPTO/SBIN/zepto@ybl/Payment,340,0,Groceries,0.81,False
+2026-09-30,UPI/DR/840088228985/SWIGGY/SBIN/swiggy@icici/Payment,447,0,Food delivery,0.91,False
+2026-09-30,UPI/DR/968659496915/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,16,0,Food out,0.97,False
+2026-09-30,UPI/DR/934193698543/Santosh Tea/ICIC/9819011223@ybl/Payment,16,0,Food out,0.97,False
+2026-10-01,UPI/DR/484190889502/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,123,0,Food out,0.95,False
+2026-10-01,UPI/DR/656332026783/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,43,0,Transport,0.96,False
+2026-10-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-123469810439,0,8000,Income,0.74,False
+2026-10-02,UPI/DR/221193691845/Santosh Tea/ICIC/9819011223@ybl/Payment,38,0,Food out,0.97,False
+2026-10-02,UPI/DR/587931763096/SURESH YADAV/SBIN/7738099876@paytm/Payment,25,0,Transport,0.92,False
+2026-10-02,UPI/DR/689443803087/BLINK COMMERCE/PYTM/blinkit@hdfcbank/Payment,190,0,Transport,0.49,True
+2026-10-03,UPI/DR/625492730585/MMOPL METRO/YESB/mumbaimetro@icici/Payment,47,0,Transport,0.96,False
+2026-10-03,UPI/DR/631622385181/SURESH YADAV/UTIB/7738099876@paytm/Payment,27,0,Transport,0.92,False
+2026-10-03,UPI/DR/503315604924/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,94,0,Transport,0.49,True
+2026-10-04,UPI/DR/977009779491/Santosh Tea/SBIN/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-10-04,UPI/DR/489430581219/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-10-04,UPI/DR/207410633175/SURESH YADAV/PYTM/7738099876@paytm/Payment,105,0,Transport,0.92,False
+2026-10-04,UPI/DR/832689011260/BLINK COMMERCE/ICIC/blinkit@hdfcbank/Payment,416,0,Food delivery,0.36,True
+2026-10-05,UPI/DR/788557297524/Santosh Tea/UTIB/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-10-05,UPI/DR/605996924484/SOMAIYA CANTEEN/HDFC/somaiyacanteen@sbi/Payment,134,0,Food out,0.95,False
+2026-10-05,UPI/DR/748499267121/MYNTRA/HDFC/myntra@icici/Payment,636,0,Shopping,0.52,False
+2026-10-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-143488873902,6500,0,Rent,0.67,False
+2026-10-06,UPI/DR/529266960110/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,55,0,Food out,0.95,False
+2026-10-06,UPI/DR/451109698349/PRIYA MEHTA/PYTM/9722553624@ybl/Payment,802,0,Transfers to friends,0.57,True
+2026-10-07,UPI/DR/232641046595/SURESH YADAV/HDFC/7738099876@paytm/Payment,87,0,Transport,0.92,False
+2026-10-07,UPI/DR/300981218883/APOLLO PHARMACY/UTIB/apollo@axisbank/Payment,408,0,Health,0.42,False
+2026-10-08,UPI/DR/391585427351/Zomato Ltd/SBIN/zomato@hdfcbank/Payment,470,0,Food delivery,0.91,False
+2026-10-08,UPI/DR/885094607286/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,101,0,Food out,0.95,False
+2026-10-08,UPI/DR/250862927537/BLINK COMMERCE/YESB/blinkit@hdfcbank/Payment,322,0,Food delivery,0.36,True
+2026-10-08,UPI/DR/616723222469/RAPIDO/SBIN/rapido@axisbank/Payment,108,0,Transport,0.49,True
+2026-10-09,UPI/DR/410284816250/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,153,0,Food out,0.95,False
+2026-10-09,UPI/DR/881950817290/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,29,0,Transport,0.96,False
+2026-10-09,UPI/DR/642374584983/Mahesh Vada Pav/PYTM/9867012345@ybl/Payment,41,0,Food out,0.56,True
+2026-10-09,UPI/DR/670395089683/AMAZON PAY/ICIC/amazonpay@apl/Payment,761,0,Shopping,0.35,True
+2026-10-10,UPI/DR/571333388853/PAYTM/PYTM/paytm@paytm/DTH recharge,409,0,Bills & recharge,0.7,False
+2026-10-11,UPI/DR/613556361777/Santosh Tea/UTIB/9819011223@ybl/Payment,30,0,Food out,0.97,False
+2026-10-11,UPI/DR/840206794813/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,21,0,Transport,0.96,False
+2026-10-11,UPI/DR/684056748424/SURESH YADAV/PYTM/7738099876@paytm/Payment,107,0,Transport,0.92,False
+2026-10-11,UPI/DR/976152397040/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,108,0,Transport,0.49,True
+2026-10-11,UPI/DR/349037289416/MAHESH GUPTA/ICIC/9867012345@ybl/Payment,52,0,Food out,0.39,True
+2026-10-12,UPI/DR/954432717750/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,27,0,Transport,0.96,False
+2026-10-12,UPI/DR/909972896113/Amazon Seller Services/UTIB/amazon@apl/Payment,1086,0,Shopping,0.88,False
+2026-10-12,UPI/DR/258690145554/PAYTM/UTIB/paytm@paytm/DTH recharge,498,0,Bills & recharge,0.7,False
+2026-10-13,UPI/DR/127295492290/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-10-13,UPI/DR/397082367445/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,70,0,Food out,0.95,False
+2026-10-13,UPI/DR/428720976285/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,35,0,Transport,0.96,False
+2026-10-14,UPI/DR/828579765864/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,101,0,Food out,0.95,False
+2026-10-14,UPI/DR/626983185280/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,20,0,Transport,0.96,False
+2026-10-14,UPI/DR/317667384445/BLINKIT/HDFC/blinkit@hdfcbank/Payment,614,0,Food delivery,0.36,True
+2026-10-15,UPI/DR/189665114338/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-10-15,UPI/DR/419936231175/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-10-15,UPI/DR/349484236674/SOMAIYA CANTEEN/UTIB/somaiyacanteen@sbi/Payment,57,0,Food out,0.95,False
+2026-10-15,UPI/DR/222382118462/NEHA JOSHI/YESB/9225620896@ybl/dinner,1079,0,Transfers to friends,0.72,False
+2026-10-16,UPI/DR/888139689795/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,16,0,Food out,0.97,False
+2026-10-16,UPI/DR/124758433402/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,33,0,Transport,0.96,False
+2026-10-17,UPI/DR/238329410905/SWIGGY/UTIB/swiggy@icici/Payment,597,0,Food delivery,0.91,False
+2026-10-17,UPI/DR/294570208086/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,24,0,Transport,0.96,False
+2026-10-17,UPI/DR/522200865836/DMART/HDFC/dmart@hdfcbank/Payment,1166,0,Groceries,0.77,False
+2026-10-17,UPI/DR/589321361463/KIRANAKART TECHNOLOGIES/HDFC/zepto@ybl/Payment,482,0,Groceries,0.85,False
+2026-10-18,UPI/DR/388620849524/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,25,0,Food out,0.97,False
+2026-10-18,UPI/DR/498102701578/Santosh Tea/PYTM/9819011223@ybl/Payment,25,0,Food out,0.97,False
+2026-10-18,UPI/DR/580693461482/OLA/HDFC/olacabs@hdfcbank/Payment,369,0,Transport,0.87,False
+2026-10-18,UPI/DR/318632688427/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,43,0,Transport,0.96,False
+2026-10-18,UPI/DR/155935077886/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,66,0,Transport,0.49,True
+2026-10-18,UPI/DR/239007011162/AMAZON PAY/ICIC/amazonpay@apl/Order,1236,0,Shopping,0.62,False
+2026-10-19,UPI/DR/110332259405/AMAZON/HDFC/amazon@apl/Payment,1185,0,Shopping,0.83,False
+2026-10-19,UPI/DR/266140034247/NEHA JOSHI/UTIB/9394921403@ybl/dinner,1160,0,Transfers to friends,0.72,False
+2026-10-20,UPI/DR/780813884257/Swiggy Instamart/YESB/swiggy@icici/Payment,190,0,Food delivery,0.8,False
+2026-10-20,UPI/DR/481534643467/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-10-20,UPI/DR/400766258753/Myntra Designs/SBIN/myntra@icici/Payment,2026,0,Shopping,0.68,False
+2026-10-22,UPI/DR/810939149580/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,136,0,Food out,0.95,False
+2026-10-22,UPI/DR/171420251412/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,29,0,Transport,0.96,False
+2026-10-22,UPI/DR/208221083937/Amazon Pay India/ICIC/amazonpay@apl/Gas bill,718,0,Bills & recharge,0.66,False
+2026-10-23,UPI/DR/208772660820/MAHESH GUPTA/SBIN/9867012345@ybl/Payment,15,0,Food out,0.56,True
+2026-10-24,UPI/DR/408285994348/Swiggy Instamart/ICIC/swiggy@icici/Payment,362,0,Food delivery,0.88,False
+2026-10-24,UPI/DR/900017067533/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,30,0,Transport,0.96,False
+2026-10-24,UPI/DR/762446257496/SURESH YADAV/PYTM/7738099876@paytm/Payment,54,0,Transport,0.92,False
+2026-10-24,UPI/DR/293886778083/PAYTM/SBIN/paytm@paytm/Movie tickets,662,0,Entertainment,0.5,True
+2026-10-24,UPI/DR/740018590541/AMIT PATIL/SBIN/9218761362@ybl/Payment,178,0,Transfers to friends,0.61,False
+2026-10-25,UPI/DR/295006532932/Canteen Somaiya/PYTM/somaiyacanteen@sbi/Payment,70,0,Food out,0.95,False
+2026-10-25,UPI/DR/621170099072/ZEPTO/UTIB/zepto@ybl/Payment,604,0,Groceries,0.81,False
+2026-10-26,UPI/DR/871718891881/Canteen Somaiya/HDFC/somaiyacanteen@sbi/Payment,71,0,Food out,0.95,False
+2026-10-26,UPI/DR/925862407565/DMART/HDFC/dmart@hdfcbank/Payment,548,0,Groceries,0.8,False
+2026-10-26,UPI/DR/517627584009/AMAZON PAY/ICIC/amazonpay@apl/Electricity bill,587,0,Bills & recharge,0.61,False
+2026-10-27,UPI/DR/830067265368/BUNDL TECHNOLOGIES/UTIB/swiggy@icici/Payment,277,0,Food delivery,0.89,False
+2026-10-27,UPI/DR/895409961004/RAMESH AUTO/SBIN/7738099876@paytm/Payment,76,0,Transport,0.92,False
+2026-10-27,UPI/DR/705704074100/MYNTRA/YESB/myntra@icici/Payment,847,0,Shopping,0.52,False
+2026-10-27,UPI/DR/887384022530/ROPPEN TRANSPORTATION/UTIB/rapido@axisbank/Payment,42,0,Food out,0.45,True
+2026-10-27,UPI/DR/381595249055/MAHESH GUPTA/ICIC/9867012345@ybl/Payment,38,0,Food out,0.56,True
+2026-10-28,UPI/DR/554241856179/Swiggy Instamart/PYTM/swiggy@icici/Payment,142,0,Food delivery,0.8,False
+2026-10-28,UPI/DR/414320535119/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,121,0,Food out,0.95,False
+2026-10-28,UPI/DR/549568974604/RAMESH AUTO/UTIB/7738099876@paytm/Payment,105,0,Transport,0.92,False
+2026-10-28,UPI/DR/869838771763/KIRANAKART TECHNOLOGIES/YESB/zepto@ybl/Payment,589,0,Groceries,0.85,False
+2026-10-28,UPI/DR/285107699157/RAPIDO/YESB/rapido@axisbank/Payment,199,0,Transport,0.49,True
+2026-10-29,UPI/DR/948752981967/Swiggy Instamart/PYTM/swiggy@icici/Payment,181,0,Food delivery,0.8,False
+2026-10-29,UPI/DR/768546596321/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,132,0,Food out,0.95,False
+2026-10-30,UPI/DR/677329165277/Uber/UTIB/uber@axisbank/Payment,388,0,Transport,0.87,False
+2026-10-30,UPI/DR/659424664288/Mumbai Metro One/UTIB/mumbaimetro@icici/Payment,42,0,Transport,0.96,False
+2026-10-30,UPI/DR/722045135722/AMAZON PAY/YESB/amazonpay@apl/Payment,1398,0,Shopping,0.61,False
+2026-10-31,UPI/DR/756794521905/UBER INDIA/HDFC/uber@axisbank/Payment,240,0,Transport,0.86,False
+2026-10-31,UPI/DR/865700658096/Mumbai Metro One/YESB/mumbaimetro@icici/Payment,54,0,Transport,0.96,False
+2026-10-31,UPI/DR/953919072563/DMART/YESB/dmart@hdfcbank/Payment,484,0,Groceries,0.8,False
+2026-10-31,UPI/DR/986399189324/AMAZON/HDFC/amazon@apl/Payment,1036,0,Shopping,0.83,False
+2026-10-31,UPI/DR/148446776502/ROPPEN TRANSPORTATION/ICIC/rapido@axisbank/Payment,83,0,Transport,0.49,True
+2026-11-01,UPI/DR/454106038182/Amazon Seller Services/HDFC/amazon@apl/Payment,418,0,Shopping,0.75,False
+2026-11-01,UPI/DR/587370758440/NETFLIX/UTIB/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-11-01,UPI/DR/959298474554/KARAN KAPOOR/HDFC/9087867112@ybl/notes,1339,0,Transfers to friends,0.69,False
+2026-11-01,NEFT CR-PARENT ACCOUNT-POCKET MONEY-851021061155,0,8000,Income,0.74,False
+2026-11-02,UPI/DR/379902115912/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,30,0,Food out,0.97,False
+2026-11-02,UPI/DR/701205201292/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,30,0,Food out,0.97,False
+2026-11-02,UPI/DR/791875494651/Canteen Somaiya/YESB/somaiyacanteen@sbi/Payment,114,0,Food out,0.95,False
+2026-11-02,UPI/DR/764918855653/ANI TECHNOLOGIES/SBIN/olacabs@hdfcbank/Payment,348,0,Transport,0.85,False
+2026-11-02,UPI/DR/479550194369/MMOPL METRO/SBIN/mumbaimetro@icici/Payment,56,0,Transport,0.96,False
+2026-11-03,UPI/DR/877361278809/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-11-03,UPI/DR/341516744419/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,129,0,Food out,0.95,False
+2026-11-03,UPI/DR/346162382076/Myntra Designs/SBIN/myntra@icici/Payment,797,0,Shopping,0.46,False
+2026-11-03,UPI/DR/374650293118/RAHUL SHAH/PYTM/8609034767@ybl/trip,824,0,Transfers to friends,0.77,False
+2026-11-04,UPI/DR/925457361198/SURESH YADAV/SBIN/7738099876@paytm/Payment,82,0,Transport,0.92,False
+2026-11-05,UPI/DR/921447082012/SWIGGY/SBIN/swiggy@icici/Payment,311,0,Food delivery,0.91,False
+2026-11-05,UPI/DR/605621763876/SOMAIYA CANTEEN/UTIB/somaiyacanteen@sbi/Payment,48,0,Food out,0.97,False
+2026-11-05,UPI/DR/868100821738/NEHA JOSHI/ICIC/8240630041@ybl/dinner,1466,0,Transfers to friends,0.72,False
+2026-11-05,NEFT DR-HDFC0001234-ANITA KULKARNI-PG RENT-559663368558,6500,0,Rent,0.67,False
+2026-11-06,UPI/DR/573472893561/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,29,0,Food out,0.97,False
+2026-11-06,UPI/DR/136826254176/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,53,0,Food out,0.95,False
+2026-11-07,UPI/DR/559412068079/UBER INDIA/HDFC/uber@axisbank/Payment,188,0,Transport,0.91,False
+2026-11-07,UPI/DR/701003574255/Mahesh Vada Pav/UTIB/9867012345@ybl/Payment,48,0,Food out,0.56,True
+2026-11-08,UPI/DR/115365865021/SANTOSH TEA CENTRE/SBIN/9819011223@ybl/Payment,26,0,Food out,0.97,False
+2026-11-09,UPI/DR/562946676980/SWIGGY/ICIC/swiggy@icici/Payment,523,0,Food delivery,0.91,False
+2026-11-09,UPI/DR/785934987023/Santosh Tea/UTIB/9819011223@ybl/Payment,24,0,Food out,0.97,False
+2026-11-09,UPI/DR/813386408746/SOMAIYA CANTEEN/ICIC/somaiyacanteen@sbi/Payment,45,0,Food out,0.97,False
+2026-11-10,UPI/DR/857051340663/ZOMATO/PYTM/zomato@hdfcbank/Payment,500,0,Food delivery,0.91,False
+2026-11-10,UPI/DR/689997265482/Santosh Tea/YESB/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-11-10,UPI/DR/456207840944/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,31,0,Food out,0.97,False
+2026-11-10,UPI/DR/452420640530/SOMAIYA CANTEEN/UTIB/somaiyacanteen@sbi/Payment,51,0,Food out,0.95,False
+2026-11-10,UPI/DR/530064774419/ROPPEN TRANSPORTATION/YESB/rapido@axisbank/Payment,112,0,Transport,0.49,True
+2026-11-11,UPI/DR/636659214330/Zomato Ltd/HDFC/zomato@hdfcbank/Payment,190,0,Food delivery,0.84,False
+2026-11-11,UPI/DR/114606382469/RAMESH AUTO/ICIC/7738099876@paytm/Payment,68,0,Transport,0.92,False
+2026-11-11,UPI/DR/412636788274/NETFLIX/SBIN/netflix@hdfcbank/Payment,199,0,Entertainment,0.76,False
+2026-11-11,UPI/DR/389862102959/MAHESH GUPTA/UTIB/9867012345@ybl/Payment,52,0,Food out,0.39,True
+2026-11-12,UPI/DR/302498023924/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-11-12,UPI/DR/355934912244/Santosh Tea/PYTM/9819011223@ybl/Payment,34,0,Food out,0.97,False
+2026-11-12,UPI/DR/302250406669/SOMAIYA CANTEEN/YESB/somaiyacanteen@sbi/Payment,153,0,Food out,0.95,False
+2026-11-12,UPI/DR/389423969576/KIRANAKART TECHNOLOGIES/PYTM/zepto@ybl/Payment,400,0,Groceries,0.85,False
+2026-11-13,UPI/DR/383657643329/Mumbai Metro One/PYTM/mumbaimetro@icici/Payment,44,0,Transport,0.96,False
+2026-11-13,UPI/DR/496577062254/BLINKIT/SBIN/blinkit@hdfcbank/Payment,341,0,Food delivery,0.36,True
+2026-11-13,UPI/DR/987422762761/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,176,0,Transport,0.49,True
+2026-11-14,UPI/DR/414729568327/UBER INDIA/UTIB/uber@axisbank/Payment,328,0,Transport,0.86,False
+2026-11-14,UPI/DR/249857120825/BLINK COMMERCE/SBIN/blinkit@hdfcbank/Payment,811,0,Food delivery,0.36,True
+2026-11-14,UPI/DR/325245019736/MAHESH GUPTA/HDFC/9867012345@ybl/Payment,33,0,Food out,0.56,True
+2026-11-15,UPI/DR/943697757855/SANTOSH TEA CENTRE/HDFC/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-11-15,UPI/DR/407999792906/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,27,0,Food out,0.97,False
+2026-11-15,UPI/DR/979084604074/SOMAIYA CANTEEN/PYTM/somaiyacanteen@sbi/Payment,48,0,Food out,0.97,False
+2026-11-15,UPI/DR/463834162826/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,36,0,Transport,0.96,False
+2026-11-15,UPI/DR/971919687887/ROPPEN TRANSPORTATION/UTIB/rapido@axisbank/Payment,147,0,Transport,0.49,True
+2026-11-16,UPI/DR/618510328448/OLA/SBIN/olacabs@hdfcbank/Payment,207,0,Transport,0.87,False
+2026-11-17,UPI/DR/907186973576/MMOPL METRO/YESB/mumbaimetro@icici/Payment,20,0,Transport,0.96,False
+2026-11-17,UPI/DR/343904950767/RAPIDO/ICIC/rapido@axisbank/Payment,96,0,Transport,0.49,True
+2026-11-18,UPI/DR/881450744399/Canteen Somaiya/UTIB/somaiyacanteen@sbi/Payment,73,0,Food out,0.95,False
+2026-11-18,UPI/DR/906119923948/ANI TECHNOLOGIES/SBIN/olacabs@hdfcbank/Payment,97,0,Transport,0.91,False
+2026-11-18,UPI/DR/349839927517/RAPIDO/SBIN/rapido@axisbank/Payment,93,0,Transport,0.49,True
+2026-11-19,UPI/DR/251305656945/UBER INDIA/PYTM/uber@axisbank/Payment,208,0,Transport,0.86,False
+2026-11-19,UPI/DR/239412587013/MMOPL METRO/YESB/mumbaimetro@icici/Payment,54,0,Transport,0.96,False
+2026-11-20,UPI/DR/139341073300/Canteen Somaiya/PYTM/somaiyacanteen@sbi/Payment,157,0,Food out,0.95,False
+2026-11-20,UPI/DR/353028351874/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,52,0,Transport,0.96,False
+2026-11-20,UPI/DR/392417301182/RAMESH AUTO/HDFC/7738099876@paytm/Payment,30,0,Transport,0.92,False
+2026-11-20,UPI/DR/712674293426/KIRANAKART TECHNOLOGIES/YESB/zepto@ybl/Payment,694,0,Groceries,0.85,False
+2026-11-20,UPI/DR/321651299299/BLINK COMMERCE/PYTM/blinkit@hdfcbank/Payment,391,0,Food delivery,0.36,True
+2026-11-20,UPI/DR/779522997119/Amazon Pay India/UTIB/amazonpay@apl/Payment,1741,0,Shopping,0.57,True
+2026-11-21,UPI/DR/951096697518/Santosh Tea/SBIN/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-11-21,UPI/DR/244177819221/SANTOSH TEA CENTRE/PYTM/9819011223@ybl/Payment,36,0,Food out,0.97,False
+2026-11-21,UPI/DR/761565157545/MMOPL METRO/ICIC/mumbaimetro@icici/Payment,47,0,Transport,0.96,False
+2026-11-21,UPI/DR/679867978050/Mahesh Vada Pav/HDFC/9867012345@ybl/Payment,45,0,Food out,0.56,True
+2026-11-22,UPI/DR/764388674865/Santosh Tea/HDFC/9819011223@ybl/Payment,37,0,Food out,0.97,False
+2026-11-22,UPI/DR/557877676037/SOMAIYA CANTEEN/SBIN/somaiyacanteen@sbi/Payment,110,0,Food out,0.95,False
+2026-11-22,UPI/DR/377830600031/OLA/HDFC/olacabs@hdfcbank/Payment,267,0,Transport,0.87,False
+2026-11-22,UPI/DR/522232221850/SURESH YADAV/HDFC/7738099876@paytm/Payment,40,0,Transport,0.92,False
+2026-11-22,UPI/DR/815353747157/MAHESH GUPTA/PYTM/9867012345@ybl/Payment,31,0,Food out,0.56,True
+2026-11-23,UPI/DR/766739509368/ZOMATO/UTIB/zomato@hdfcbank/Payment,235,0,Food delivery,0.91,False
+2026-11-23,UPI/DR/225446898342/Santosh Tea/YESB/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-11-23,UPI/DR/587152648357/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,39,0,Food out,0.97,False
+2026-11-23,UPI/DR/753821922349/MMOPL METRO/PYTM/mumbaimetro@icici/Payment,24,0,Transport,0.96,False
+2026-11-23,UPI/DR/571084851413/ROPPEN TRANSPORTATION/SBIN/rapido@axisbank/Payment,126,0,Transport,0.49,True
+2026-11-24,UPI/DR/538216878968/ZOMATO/ICIC/zomato@hdfcbank/Payment,483,0,Food delivery,0.91,False
+2026-11-24,UPI/DR/748190813940/ANI TECHNOLOGIES/YESB/olacabs@hdfcbank/Payment,264,0,Transport,0.85,False
+2026-11-24,UPI/DR/148558824843/Mahesh Vada Pav/ICIC/9867012345@ybl/Payment,37,0,Food out,0.56,True
+2026-11-25,UPI/DR/946883622141/AMAZON/ICIC/amazon@apl/Payment,3340,0,Shopping,0.83,False
+2026-11-26,UPI/DR/678913955814/BUNDL TECHNOLOGIES/HDFC/swiggy@icici/Payment,231,0,Food delivery,0.89,False
+2026-11-26,UPI/DR/547251450110/SPOTIFY INDIA/SBIN/spotify@icici/Payment,119,0,Transport,0.55,True
+2026-11-27,UPI/DR/502285834649/Santosh Tea/ICIC/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-11-27,UPI/DR/788572893149/SANTOSH TEA CENTRE/ICIC/9819011223@ybl/Payment,18,0,Food out,0.97,False
+2026-11-27,UPI/DR/152194740280/MMOPL METRO/UTIB/mumbaimetro@icici/Payment,33,0,Transport,0.96,False
+2026-11-27,UPI/DR/778725811316/Apollo Pharmacies Ltd/PYTM/apollo@axisbank/Payment,190,0,Health,0.33,False
+2026-11-28,UPI/DR/961027459924/ZOMATO/YESB/zomato@hdfcbank/Payment,151,0,Food delivery,0.82,False
+2026-11-28,UPI/DR/412049383528/SANTOSH TEA CENTRE/UTIB/9819011223@ybl/Payment,40,0,Food out,0.97,False
+2026-11-28,UPI/DR/281718149318/Canteen Somaiya/SBIN/somaiyacanteen@sbi/Payment,50,0,Food out,0.97,False
+2026-11-28,UPI/DR/107510871776/UBER INDIA/ICIC/uber@axisbank/Payment,122,0,Transport,0.91,False
+2026-11-28,UPI/DR/880882959209/Mumbai Metro One/HDFC/mumbaimetro@icici/Payment,29,0,Transport,0.96,False
+2026-11-28,UPI/DR/384494485821/DMART/UTIB/dmart@hdfcbank/Payment,2193,0,Groceries,0.77,False
+2026-11-28,UPI/DR/778113642239/ROPPEN TRANSPORTATION/PYTM/rapido@axisbank/Payment,138,0,Transport,0.49,True
+2026-11-28,UPI/DR/482988574077/NEHA JOSHI/UTIB/9907507429@ybl/trip,1080,0,Transfers to friends,0.76,False
+2026-11-29,UPI/DR/855095734460/SWIGGY/HDFC/swiggy@icici/Payment,449,0,Food delivery,0.91,False
+2026-11-29,UPI/DR/345406444527/RAPIDO/HDFC/rapido@axisbank/Payment,141,0,Transport,0.49,True
+2026-11-29,UPI/DR/640131988217/PAYTM/HDFC/paytm@paytm/Mobile recharge,415,0,Bills & recharge,0.66,False
+2026-11-30,UPI/DR/835593694652/BUNDL TECHNOLOGIES/YESB/swiggy@icici/Payment,585,0,Food delivery,0.89,False
+2026-11-30,UPI/DR/681675164724/SANTOSH TEA CENTRE/YESB/9819011223@ybl/Payment,38,0,Food out,0.97,False
+2026-11-30,UPI/DR/819120743183/SOMAIYA CANTEEN/ICIC/somaiyacanteen@sbi/Payment,97,0,Food out,0.95,False
+2026-11-30,UPI/DR/530476887806/UBER INDIA/HDFC/uber@axisbank/Payment,414,0,Transport,0.86,False
