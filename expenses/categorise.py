@@ -1,12 +1,3 @@
-"""Three ways to categorise a transaction.
-
-keyword_rules   if the narration contains SWIGGY -> Food delivery, and so on
-merchant_map    the UPI ID decides the merchant (payee names vary, UPI IDs don't);
-                a mapping table turns the merchant into a category
-model           logistic regression on payee words, UPI handle, note and amount,
-                trained on months I labelled by hand; each guess has a confidence,
-                and unsure guesses are left for me to check
-"""
 from __future__ import annotations
 
 import numpy as np
