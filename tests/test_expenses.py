@@ -15,8 +15,7 @@ def test_parse_neft():
 
 
 def test_keyword_rules_known_bugs():
-    # the two bugs the README describes, kept as tests so they stay visible
-    assert keyword_rules("NEFT CR-PARENT ACCOUNT-POCKET MONEY-1") == "Rent"          # 'RENT' inside 'PARENT'
+    assert keyword_rules("NEFT CR-PARENT ACCOUNT-POCKET MONEY-1") == "Rent"
     assert keyword_rules("UPI/DR/1/SURESH YADAV/UTIB/7738099876@paytm/Payment") == "Bills & recharge"
 
 

@@ -1,10 +1,3 @@
-"""Remove overlap duplicates, categorise every transaction, summarise spending.
-
-    python generate_statements.py
-    python run_categoriser.py
-
-2025 is treated as the year I labelled by hand (training); 2026 is scored.
-"""
 from __future__ import annotations
 
 from pathlib import Path
@@ -23,7 +16,6 @@ def main() -> None:
     key = pd.read_csv(ROOT / "data" / "answer_key.csv", dtype={"ref": str})
     true_spend = raw.drop_duplicates("ref").debit.sum()
 
-    # ---- 1. duplicates from overlapping exports
     naive = raw.drop_duplicates(["date", "debit", "credit", "narration"])
     naive2 = raw.assign(p=raw.narration.str.split("/").str[3]).drop_duplicates(["date", "debit", "p"])
     clean = raw.drop_duplicates("ref").copy()
@@ -33,9 +25,8 @@ def main() -> None:
     print(f"  drop same date+amount+payee   Rs {naive2.debit.sum():>10,.0f}  ({naive2.debit.sum() / true_spend - 1:+.1%}, "
           f"{len(clean) - len(naive2)} real payments deleted)")
     print(f"  drop same reference number    Rs {clean.debit.sum():>10,.0f}  (exact)")
-    _ = naive  # narration differs per payment (unique ref inside), so a full-row check removes nothing extra
+    _ = naive
 
-    # ---- 2. categorise
     clean = clean.join(pd.DataFrame([parse_narration(n) for n in clean.narration], index=clean.index))
     clean = clean.merge(key, on="ref")
     train = clean[clean.date.dt.year == 2025]
@@ -50,7 +41,6 @@ def main() -> None:
     for k, v in top.items():
         print(f"       {v:>4}  {k}")
 
-    # merchant map: a UPI ID whose 2025 labels agree >= 95% decides the category
     shares = train[train.upi_id != ""].groupby("upi_id").true_category.agg(
         category=lambda s: s.mode().iloc[0], agreement=lambda s: s.value_counts(normalize=True).iloc[0],
         payee_spellings=lambda s: None)
@@ -76,7 +66,6 @@ def main() -> None:
           f"auto-categorised {auto.mean():.1%} at {(test.final[auto] == test.true_category[auto]).mean():.1%}, "
           f"{test.needs_review.sum()} left to check")
 
-    # ---- outputs
     OUT.mkdir(exist_ok=True)
     mapping.reset_index().rename(columns={"upi_id": "upi_id"}).to_csv(OUT / "merchant_mapping.csv", index=False)
     test[["date", "narration", "debit", "credit", "final", "confidence", "needs_review"]].rename(

@@ -1,4 +1,3 @@
-
 from __future__ import annotations
 
 import re
@@ -30,5 +29,4 @@ def parse_narration(n: str) -> dict:
 
 
 def is_person_handle(handle: str) -> bool:
-    """UPI IDs made of a 10-digit phone number usually belong to a person or a small stall."""
     return bool(re.fullmatch(r"\d{10}", handle))

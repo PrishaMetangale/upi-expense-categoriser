@@ -1,20 +1,3 @@
-"""Generate 23 monthly bank statement exports for one student's account
-(Jan 2025 - Nov 2026), the way they come out of net banking.
-
-What makes them messy:
-  * each export was downloaded from the 25th of the previous month, so
-    consecutive files overlap by about 6 days: the same payment appears twice
-  * the same merchant shows up under different payee names: Swiggy is
-    "SWIGGY", "Swiggy Instamart" or its company name "BUNDL TECHNOLOGIES"
-  * some payees do two jobs: Amazon Pay is used for shopping and for the
-    electricity bill; Paytm for recharges and movie tickets
-  * real repeats: two Rs 20 chai payments at the same stall on the same day
-    are two payments, not a duplicate
-
-The `true_category` column is the answer key, used only for scoring.
-
-    python generate_statements.py   -> data/statements/*.csv, data/answer_key.csv
-"""
 from __future__ import annotations
 
 import random
@@ -26,7 +9,6 @@ import pandas as pd
 SEED = 21
 OUT = Path(__file__).parent / "data"
 
-# merchant: (category, payee spellings, upi handle, amount range, uses per month)
 MERCHANTS = {
     "Swiggy": ("Food delivery", ["SWIGGY", "Swiggy Instamart", "BUNDL TECHNOLOGIES"], "swiggy@icici", (120, 650), 5),
     "Zomato": ("Food delivery", ["ZOMATO", "Zomato Ltd", "zomato online"], "zomato@hdfcbank", (150, 700), 4),
@@ -45,7 +27,6 @@ MERCHANTS = {
     "Apollo Pharmacy": ("Health", ["APOLLO PHARMACY", "Apollo Pharmacies Ltd"], "apollo@axisbank", (80, 900), 1),
     "Jio": ("Bills & recharge", ["RELIANCE JIO", "Jio Prepaid"], "jio@sbi", (299, 299), 1),
 }
-# merchants that only appear in 2026: never seen in the hand-labelled months
 NEW_IN_2026 = {
     "Blinkit": ("Groceries", ["BLINKIT", "BLINK COMMERCE"], "blinkit@hdfcbank", (120, 900), 3),
     "Rapido": ("Transport", ["RAPIDO", "ROPPEN TRANSPORTATION"], "rapido@axisbank", (40, 200), 4),
@@ -53,7 +34,6 @@ NEW_IN_2026 = {
     "Spotify": ("Entertainment", ["SPOTIFY INDIA"], "spotify@icici", (119, 119), 1),
 }
 NEW_FRIENDS = ["KARAN KAPOOR", "ISHA MENON", "YASH PAWAR"]
-# payees that do two jobs: the note decides the category
 AMAZON_PAY = [("Bills & recharge", "Electricity bill"), ("Shopping", "Order"), ("Bills & recharge", "Gas bill")]
 PAYTM = [("Bills & recharge", "Mobile recharge"), ("Entertainment", "Movie tickets"), ("Bills & recharge", "DTH recharge")]
 FRIENDS = ["RAHUL SHAH", "PRIYA MEHTA", "AMIT PATIL", "SNEHA IYER", "ROHAN DESAI", "NEHA JOSHI"]
@@ -77,7 +57,7 @@ def main() -> None:
         merchants = {**MERCHANTS, **NEW_IN_2026} if d.year == 2026 else MERCHANTS
         for m, (cat, payees, vpa, (lo, hi), per_month) in merchants.items():
             if rng.random() < per_month / 30:
-                n = 2 if m == "Chai stall" and rng.random() < 0.35 else 1   # chai twice a day
+                n = 2 if m == "Chai stall" and rng.random() < 0.35 else 1
                 amount = rng.randint(lo, hi)
                 for _ in range(n):
                     nar, rrn = upi(rng, rng.choice(payees), vpa)
@@ -85,14 +65,14 @@ def main() -> None:
         if rng.random() < 2 / 30:
             cat, note = rng.choice(AMAZON_PAY)
             if rng.random() < 0.3:
-                note = "Payment"   # no note: even I can't tell what this was
+                note = "Payment"
             nar, rrn = upi(rng, rng.choice(["AMAZON PAY", "Amazon Pay India"]), "amazonpay@apl", note)
             add(d, nar, rrn, rng.randint(150, 1800), 0, cat)
         if rng.random() < 1.5 / 30:
             cat, note = rng.choice(PAYTM)
             nar, rrn = upi(rng, "PAYTM", "paytm@paytm", note)
             add(d, nar, rrn, rng.randint(150, 700), 0, cat)
-        if rng.random() < 4 / 30:   # splitting bills with friends
+        if rng.random() < 4 / 30:
             f = rng.choice(FRIENDS + (NEW_FRIENDS if d.year == 2026 else []))
             nar, rrn = upi(rng, f, f"{rng.randint(7000000000, 9999999999)}@ybl", rng.choice(["", "dinner", "trip", "notes"]))
             add(d, nar, rrn, rng.randint(50, 1500), 0, "Transfers to friends")
@@ -107,7 +87,6 @@ def main() -> None:
     all_txns = pd.DataFrame(txns)
     all_txns["txn_date"] = pd.to_datetime(all_txns.txn_date)
 
-    # monthly exports, each starting on the 25th of the previous month -> overlaps
     (OUT / "statements").mkdir(parents=True, exist_ok=True)
     months = pd.period_range("2025-01", "2026-11", freq="M")
     for p in months:
