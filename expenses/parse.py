@@ -1,7 +1,4 @@
-"""Read statement exports and pull the useful parts out of each narration.
 
-UPI narration:  UPI/DR/<12-digit ref>/<payee name>/<bank>/<upi id>/<note>
-"""
 from __future__ import annotations
 
 import re
