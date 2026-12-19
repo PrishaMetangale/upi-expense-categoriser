@@ -16,7 +16,8 @@ KEYWORDS = {
 REVIEW_BELOW = 0.60
 
 
-def keyword_rules(narration: str) -> str:
+# first try, kept for comparison. dont use
+def keyword_rules(narration):
     n = narration.upper()
     for k, cat in KEYWORDS.items():
         if k in n:
@@ -32,7 +33,7 @@ def text_features(df: pd.DataFrame) -> pd.Series:
             + " " + df.channel + " " + person)
 
 
-def train_model(df: pd.DataFrame, labels: pd.Series):
+def train_model(df, labels):
     model = make_pipeline(TfidfVectorizer(token_pattern=r"[a-z0-9_@&]+", ngram_range=(1, 2)),
                           LogisticRegression(max_iter=2000))
     model.fit(text_features(df), labels)

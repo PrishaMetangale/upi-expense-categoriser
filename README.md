@@ -2,7 +2,7 @@
 
 Takes 23 monthly bank statement exports and turns them into one list of transactions with a category, a confidence score and a monthly summary. Anything it's unsure about gets flagged for a person to check.
 
-UPI narrations look like this, which is why it's not just a lookup:
+UPI narrations look like this, wich is why it's not just a lookup:
 
 ```
 UPI/DR/692093570168/BUNDL TECHNOLOGIES/ICIC/swiggy@icici/Payment
@@ -10,7 +10,7 @@ UPI/DR/692093570168/BUNDL TECHNOLOGIES/ICIC/swiggy@icici/Payment
 
 The statements are synthetic (`generate_statements.py`, Jan 2025 - Nov 2026) and come with an answer key so everything can be scored.
 
-## Duplicates
+## duplicates
 
 Each export starts in the last week of the previous month, so the files overlap and 421 payments show up twice. Total spend was 15.4% too high.
 
@@ -22,7 +22,7 @@ Each export starts in the last week of the previous month, so the files overlap 
 
 Same date/amount/payee looked like the obvious fix but it deletes real payments, e.g. two ₹20 chai payments at the same stall on the same day. The 12 digit UPI reference is unique per payment so that's the key now.
 
-## Categories
+## categories
 
 Trained on 2025 (treated as hand labelled), tested on 2026.
 
@@ -41,13 +41,13 @@ So merchants are mapped by UPI ID instead of name ([output/merchant_mapping.csv]
 
 The model is logistic regression on payee words, UPI handle, note and amount band. Under 0.60 confidence it flags instead of guessing. 83.8% gets done automatically at 99.9% accuracy, 169 are left to check, mostly 4 merchants that only appear in 2026 (Blinkit, Rapido, a new vada pav stall). Labelling each once adds it to the map.
 
-## Output
+## output
 
 - `output/categorised_2026.csv` - every 2026 transaction with category, confidence, review flag
 - `output/monthly_spend_2026.csv` - spend by month and category
 - `output/merchant_mapping.csv`
 
-## Run
+## run
 
 ```bash
 pip install -r requirements.txt
